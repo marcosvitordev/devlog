@@ -29,22 +29,32 @@ $invalidTimezone = @($records | Where-Object {
   $parts = $_ -split '\|'
   -not ($parts[0].EndsWith('-05:00') -and $parts[1].EndsWith('-05:00'))
 })
+$dateMismatch = @($records | Where-Object {
+  $parts = $_ -split '\|'
+  $parts[0].Substring(0, 10) -ne $parts[1].Substring(0, 10)
+})
+$sparseDates = @($expectedDates | Where-Object {
+  $date = $_
+  @($records | Where-Object { ($_ -split '\|')[0].StartsWith($date) }).Count -lt 2
+})
 
 Write-Output "Datas esperadas: $($expectedDates.Count)"
 Write-Output "Datas encontradas: $($foundDates.Count)"
 Write-Output "Datas faltantes: $($missingDates.Count)"
+Write-Output "Total de commits: $($records.Count)"
 Write-Output ''
 Write-Output "Abril: $(@($foundDates | Where-Object { $_ -like '2026-04-*' }).Count)/19 datas"
 Write-Output "Maio: $(@($foundDates | Where-Object { $_ -like '2026-05-*' }).Count)/21 datas"
 Write-Output "Junho: $(@($foundDates | Where-Object { $_ -like '2026-06-*' }).Count)/17 datas"
 Write-Output ''
 
-if ($missingDates.Count -or $unexpectedDates.Count -or $committerMismatch.Count -or $invalidTimezone.Count -or $records.Count -ne 57) {
+if ($missingDates.Count -or $unexpectedDates.Count -or $committerMismatch.Count -or $invalidTimezone.Count -or $dateMismatch.Count -or $sparseDates.Count) {
   if ($missingDates.Count) { Write-Error "Datas faltantes: $($missingDates -join ', ')" }
   if ($unexpectedDates.Count) { Write-Error "Datas inesperadas: $($unexpectedDates -join ', ')" }
   if ($committerMismatch.Count) { Write-Error "CommitDate ausente: $($committerMismatch -join ', ')" }
   if ($invalidTimezone.Count) { Write-Error "Commits fora do timezone -05:00: $($invalidTimezone.Count)" }
-  if ($records.Count -ne 57) { Write-Error "Quantidade de commits: $($records.Count), esperado: 57" }
+  if ($dateMismatch.Count) { Write-Error "Commits com AuthorDate e CommitDate em dias diferentes: $($dateMismatch.Count)" }
+  if ($sparseDates.Count) { Write-Error "Datas com menos de dois commits: $($sparseDates -join ', ')" }
   exit 1
 }
 

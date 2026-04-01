@@ -2,7 +2,7 @@
 
 Um diário de atividades para organizar projetos, estudos, tecnologias e a evolução cotidiana de quem desenvolve software.
 
-> **Nota sobre o histórico:** o histórico retroativo deste repositório foi criado intencionalmente como demonstração e teste de Git. As datas representam uma evolução simulada e controlada do produto.
+> **Nota sobre o histórico:** o histórico retroativo deste repositório foi criado intencionalmente como demonstração e teste de Git. As datas e a densidade variável de commits representam uma evolução simulada e controlada do produto.
 
 ## Recursos
 
@@ -57,4 +57,4 @@ Projetos e registros não saem do dispositivo. Limpar os dados do site no navega
 
 ## Verificação do histórico
 
-O script PowerShell em `scripts/verify-git-history.ps1` compara o histórico com as 57 datas esperadas e verifica autor, committer e timezone `-05:00`.
+O script PowerShell em `scripts/verify-git-history.ps1` compara o histórico com as 57 datas esperadas, exige múltiplos commits por dia e verifica autor, committer e timezone `-05:00`.
