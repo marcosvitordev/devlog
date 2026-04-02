@@ -2,3 +2,8 @@
 
 Registro dos checkpoints de implementação do DevLog. As notas explicam como cada incremento contribuiu para o produto e quais arquivos concentraram a mudança.
 
+
+## 2026-04-02 â€” configure typescript environment
+
+- Checkpoint: o incremento **configure typescript environment** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
+- Escopo principal revisado: `tsconfig.app.json`, `tsconfig.json`, `tsconfig.node.json`.
