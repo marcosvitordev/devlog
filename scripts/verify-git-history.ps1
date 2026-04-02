@@ -35,7 +35,7 @@ $dateMismatch = @($records | Where-Object {
 })
 $sparseDates = @($expectedDates | Where-Object {
   $date = $_
-  @($records | Where-Object { ($_ -split '\|')[0].StartsWith($date) }).Count -lt 2
+  @($records | Where-Object { ($_ -split '\|')[0].StartsWith($date) }).Count -lt 4
 })
 
 Write-Output "Datas esperadas: $($expectedDates.Count)"
@@ -54,7 +54,7 @@ if ($missingDates.Count -or $unexpectedDates.Count -or $committerMismatch.Count 
   if ($committerMismatch.Count) { Write-Error "CommitDate ausente: $($committerMismatch -join ', ')" }
   if ($invalidTimezone.Count) { Write-Error "Commits fora do timezone -05:00: $($invalidTimezone.Count)" }
   if ($dateMismatch.Count) { Write-Error "Commits com AuthorDate e CommitDate em dias diferentes: $($dateMismatch.Count)" }
-  if ($sparseDates.Count) { Write-Error "Datas com menos de dois commits: $($sparseDates -join ', ')" }
+  if ($sparseDates.Count) { Write-Error "Datas com menos de quatro commits: $($sparseDates -join ', ')" }
   exit 1
 }
 

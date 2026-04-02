@@ -57,4 +57,4 @@ Projetos e registros não saem do dispositivo. Limpar os dados do site no navega
 
 ## Verificação do histórico
 
-O script PowerShell em `scripts/verify-git-history.ps1` compara o histórico com as 57 datas esperadas, exige múltiplos commits por dia e verifica autor, committer e timezone `-05:00`.
+O script PowerShell em `scripts/verify-git-history.ps1` compara o histórico com as 57 datas esperadas, exige ao menos quatro commits não vazios por dia e verifica autor, committer e timezone `-05:00`.
