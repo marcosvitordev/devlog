@@ -7,3 +7,8 @@ Notas sobre limites de componentes, fluxo de dados e escolhas de implementação
 
 - Limite observado: estado permanece no contexto e apresentaÃ§Ã£o fica nos componentes.
 - RelaÃ§Ã£o com o cÃ³digo: `.gitignore`, `README.md`, `package.json` concentra a responsabilidade introduzida em `503c09c`.
+
+## 2026-04-02 â€” configure typescript environment
+
+- Limite observado: tipos de domÃ­nio sÃ£o reutilizados sem duplicar contratos.
+- RelaÃ§Ã£o com o cÃ³digo: `tsconfig.app.json`, `tsconfig.json`, `tsconfig.node.json` concentra a responsabilidade introduzida em `70641dc`.
