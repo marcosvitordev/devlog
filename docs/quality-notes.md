@@ -7,3 +7,8 @@ Revisões técnicas realizadas durante a evolução demonstrativa do projeto, co
 
 - Foco da revisÃ£o: persistÃªncia dos dados e recuperaÃ§Ã£o apÃ³s recarregar a pÃ¡gina.
 - EvidÃªncia: alteraÃ§Ã£o-base `70641dc` inspecionada junto dos arquivos `tsconfig.app.json`, `tsconfig.json`, `tsconfig.node.json`.
+
+## 2026-04-03 â€” configure vite entrypoint
+
+- Foco da revisÃ£o: navegaÃ§Ã£o por teclado, foco visÃ­vel e semÃ¢ntica acessÃ­vel.
+- EvidÃªncia: alteraÃ§Ã£o-base `5c2d1dc` inspecionada junto dos arquivos `index.html`, `vite.config.ts`.
