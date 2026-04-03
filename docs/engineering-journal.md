@@ -7,3 +7,8 @@ Registro dos checkpoints de implementação do DevLog. As notas explicam como ca
 
 - Checkpoint: o incremento **configure typescript environment** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
 - Escopo principal revisado: `tsconfig.app.json`, `tsconfig.json`, `tsconfig.node.json`.
+
+## 2026-04-03 â€” configure vite entrypoint
+
+- Checkpoint: o incremento **configure vite entrypoint** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
+- Escopo principal revisado: `index.html`, `vite.config.ts`.
