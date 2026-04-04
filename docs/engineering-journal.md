@@ -12,3 +12,8 @@ Registro dos checkpoints de implementação do DevLog. As notas explicam como ca
 
 - Checkpoint: o incremento **configure vite entrypoint** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
 - Escopo principal revisado: `index.html`, `vite.config.ts`.
+
+## 2026-04-04 â€” configure eslint rules
+
+- Checkpoint: o incremento **configure eslint rules** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
+- Escopo principal revisado: `eslint.config.js`, `package.json`.
