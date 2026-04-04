@@ -8,3 +8,9 @@ Critérios objetivos usados para considerar cada incremento funcional, compreens
 - [x] o resultado permanece legÃ­vel nos temas claro e escuro.
 - [x] A mudanÃ§a em `tsconfig.app.json`, `tsconfig.json`, `tsconfig.node.json` possui resultado visÃ­vel ou verificÃ¡vel.
 - [x] O checkpoint `70641dc` pode ser rastreado pelo histÃ³rico.
+
+## 2026-04-03 â€” configure vite entrypoint
+
+- [x] o layout nÃ£o cria rolagem horizontal em telas pequenas.
+- [x] A mudanÃ§a em `index.html`, `vite.config.ts` possui resultado visÃ­vel ou verificÃ¡vel.
+- [x] O checkpoint `5c2d1dc` pode ser rastreado pelo histÃ³rico.
