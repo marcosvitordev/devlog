@@ -12,3 +12,8 @@ Notas sobre limites de componentes, fluxo de dados e escolhas de implementação
 
 - Limite observado: tipos de domÃ­nio sÃ£o reutilizados sem duplicar contratos.
 - RelaÃ§Ã£o com o cÃ³digo: `tsconfig.app.json`, `tsconfig.json`, `tsconfig.node.json` concentra a responsabilidade introduzida em `70641dc`.
+
+## 2026-04-04 â€” configure eslint rules
+
+- Limite observado: componentes reutilizÃ¡veis recebem dados por propriedades claras.
+- RelaÃ§Ã£o com o cÃ³digo: `eslint.config.js`, `package.json` concentra a responsabilidade introduzida em `00eb02b`.
