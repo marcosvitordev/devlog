@@ -14,3 +14,9 @@ Critérios objetivos usados para considerar cada incremento funcional, compreens
 - [x] o layout nÃ£o cria rolagem horizontal em telas pequenas.
 - [x] A mudanÃ§a em `index.html`, `vite.config.ts` possui resultado visÃ­vel ou verificÃ¡vel.
 - [x] O checkpoint `5c2d1dc` pode ser rastreado pelo histÃ³rico.
+
+## 2026-04-04 â€” configure eslint rules
+
+- [x] mensagens e estados vazios explicam o prÃ³ximo passo.
+- [x] A mudanÃ§a em `eslint.config.js`, `package.json` possui resultado visÃ­vel ou verificÃ¡vel.
+- [x] O checkpoint `00eb02b` pode ser rastreado pelo histÃ³rico.
