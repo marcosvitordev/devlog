@@ -17,3 +17,8 @@ Notas sobre limites de componentes, fluxo de dados e escolhas de implementação
 
 - Limite observado: componentes reutilizÃ¡veis recebem dados por propriedades claras.
 - RelaÃ§Ã£o com o cÃ³digo: `eslint.config.js`, `package.json` concentra a responsabilidade introduzida em `00eb02b`.
+
+## 2026-04-05 â€” add tailwind design foundation
+
+- Limite observado: utilitÃ¡rios puros concentram cÃ¡lculos que podem ser testados.
+- RelaÃ§Ã£o com o cÃ³digo: `src/index.css` concentra a responsabilidade introduzida em `559f473`.
