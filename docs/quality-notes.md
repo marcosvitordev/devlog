@@ -12,3 +12,8 @@ Revisões técnicas realizadas durante a evolução demonstrativa do projeto, co
 
 - Foco da revisÃ£o: navegaÃ§Ã£o por teclado, foco visÃ­vel e semÃ¢ntica acessÃ­vel.
 - EvidÃªncia: alteraÃ§Ã£o-base `5c2d1dc` inspecionada junto dos arquivos `index.html`, `vite.config.ts`.
+
+## 2026-04-05 â€” add tailwind design foundation
+
+- Foco da revisÃ£o: estados vazios, limites de entrada e mensagens de feedback.
+- EvidÃªncia: alteraÃ§Ã£o-base `559f473` inspecionada junto dos arquivos `src/index.css`.
