@@ -17,3 +17,8 @@ Registro dos checkpoints de implementação do DevLog. As notas explicam como ca
 
 - Checkpoint: o incremento **configure eslint rules** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
 - Escopo principal revisado: `eslint.config.js`, `package.json`.
+
+## 2026-04-05 â€” add tailwind design foundation
+
+- Checkpoint: o incremento **add tailwind design foundation** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
+- Escopo principal revisado: `src/index.css`.
