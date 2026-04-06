@@ -17,3 +17,8 @@ Revisões técnicas realizadas durante a evolução demonstrativa do projeto, co
 
 - Foco da revisÃ£o: estados vazios, limites de entrada e mensagens de feedback.
 - EvidÃªncia: alteraÃ§Ã£o-base `559f473` inspecionada junto dos arquivos `src/index.css`.
+
+## 2026-04-06 â€” define application domain types
+
+- Foco da revisÃ£o: separaÃ§Ã£o de responsabilidades e legibilidade dos componentes.
+- EvidÃªncia: alteraÃ§Ã£o-base `48081e5` inspecionada junto dos arquivos `src/types/index.ts`.
