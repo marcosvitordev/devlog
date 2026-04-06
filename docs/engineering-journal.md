@@ -22,3 +22,8 @@ Registro dos checkpoints de implementação do DevLog. As notas explicam como ca
 
 - Checkpoint: o incremento **add tailwind design foundation** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
 - Escopo principal revisado: `src/index.css`.
+
+## 2026-04-06 â€” define application domain types
+
+- Checkpoint: o incremento **define application domain types** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
+- Escopo principal revisado: `src/types/index.ts`.
