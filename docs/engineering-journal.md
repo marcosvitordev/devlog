@@ -27,3 +27,8 @@ Registro dos checkpoints de implementação do DevLog. As notas explicam como ca
 
 - Checkpoint: o incremento **define application domain types** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
 - Escopo principal revisado: `src/types/index.ts`.
+
+## 2026-04-07 â€” add date and duration utilities
+
+- Checkpoint: o incremento **add date and duration utilities** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
+- Escopo principal revisado: `src/utils/date.ts`.
