@@ -20,3 +20,9 @@ Critérios objetivos usados para considerar cada incremento funcional, compreens
 - [x] mensagens e estados vazios explicam o prÃ³ximo passo.
 - [x] A mudanÃ§a em `eslint.config.js`, `package.json` possui resultado visÃ­vel ou verificÃ¡vel.
 - [x] O checkpoint `00eb02b` pode ser rastreado pelo histÃ³rico.
+
+## 2026-04-06 â€” define application domain types
+
+- [x] a aÃ§Ã£o principal pode ser concluÃ­da sem instruÃ§Ãµes externas.
+- [x] A mudanÃ§a em `src/types/index.ts` possui resultado visÃ­vel ou verificÃ¡vel.
+- [x] O checkpoint `48081e5` pode ser rastreado pelo histÃ³rico.
