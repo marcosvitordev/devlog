@@ -7,3 +7,8 @@ Decisões de produto e arquitetura que orientaram a construção incremental do 
 
 - DecisÃ£o: manter **configure vite entrypoint** como uma etapa independente na evoluÃ§Ã£o do DevLog.
 - Motivo: preservar uma experiÃªncia consistente entre pÃ¡ginas, sem esconder o contexto da mudanÃ§a original `5c2d1dc`.
+
+## 2026-04-06 â€” define application domain types
+
+- DecisÃ£o: manter **define application domain types** como uma etapa independente na evoluÃ§Ã£o do DevLog.
+- Motivo: reduzir acoplamento e permitir evoluÃ§Ã£o incremental, sem esconder o contexto da mudanÃ§a original `48081e5`.
