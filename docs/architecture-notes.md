@@ -22,3 +22,8 @@ Notas sobre limites de componentes, fluxo de dados e escolhas de implementação
 
 - Limite observado: utilitÃ¡rios puros concentram cÃ¡lculos que podem ser testados.
 - RelaÃ§Ã£o com o cÃ³digo: `src/index.css` concentra a responsabilidade introduzida em `559f473`.
+
+## 2026-04-07 â€” add date and duration utilities
+
+- Limite observado: tipos de domÃ­nio sÃ£o reutilizados sem duplicar contratos.
+- RelaÃ§Ã£o com o cÃ³digo: `src/utils/date.ts` concentra a responsabilidade introduzida em `d6a9f61`.
