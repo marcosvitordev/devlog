@@ -12,3 +12,8 @@ Pequenos acompanhamentos de manutenção, compatibilidade e operação local reg
 
 - VerificaÃ§Ã£o: artefatos gerados continuam ignorados pelo repositÃ³rio.
 - Acompanhamento: `eslint.config.js`, `package.json` permaneceu consistente apÃ³s o incremento `00eb02b`.
+
+## 2026-04-07 â€” add date and duration utilities
+
+- VerificaÃ§Ã£o: nomes, imports e estrutura de pastas permanecem previsÃ­veis.
+- Acompanhamento: `src/utils/date.ts` permaneceu consistente apÃ³s o incremento `d6a9f61`.
