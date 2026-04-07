@@ -26,3 +26,9 @@ Critérios objetivos usados para considerar cada incremento funcional, compreens
 - [x] a aÃ§Ã£o principal pode ser concluÃ­da sem instruÃ§Ãµes externas.
 - [x] A mudanÃ§a em `src/types/index.ts` possui resultado visÃ­vel ou verificÃ¡vel.
 - [x] O checkpoint `48081e5` pode ser rastreado pelo histÃ³rico.
+
+## 2026-04-07 â€” add date and duration utilities
+
+- [x] o resultado permanece legÃ­vel nos temas claro e escuro.
+- [x] A mudanÃ§a em `src/utils/date.ts` possui resultado visÃ­vel ou verificÃ¡vel.
+- [x] O checkpoint `d6a9f61` pode ser rastreado pelo histÃ³rico.
