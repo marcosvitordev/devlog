@@ -14,3 +14,9 @@ Casos de teste e verificações manuais associados aos incrementos do DevLog. Ca
 - CenÃ¡rio: repetir a interaÃ§Ã£o com teclado e em viewport reduzida.
 - Escopo exercitado: `eslint.config.js`, `package.json`, partindo do incremento `00eb02b`.
 - Resultado esperado: a funcionalidade responde de forma determinÃ­stica e sem perda de dados.
+
+## 2026-04-07 â€” add date and duration utilities
+
+- CenÃ¡rio: exercitar entradas vazias, limites e valores inesperados.
+- Escopo exercitado: `src/utils/date.ts`, partindo do incremento `d6a9f61`.
+- Resultado esperado: a funcionalidade responde de forma determinÃ­stica e sem perda de dados.
