@@ -32,3 +32,8 @@ Registro dos checkpoints de implementação do DevLog. As notas explicam como ca
 
 - Checkpoint: o incremento **add date and duration utilities** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
 - Escopo principal revisado: `src/utils/date.ts`.
+
+## 2026-04-08 â€” add local storage persistence hook
+
+- Checkpoint: o incremento **add local storage persistence hook** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
+- Escopo principal revisado: `src/hooks/useLocalStorage.ts`.
