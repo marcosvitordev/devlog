@@ -22,3 +22,8 @@ Revisões técnicas realizadas durante a evolução demonstrativa do projeto, co
 
 - Foco da revisÃ£o: separaÃ§Ã£o de responsabilidades e legibilidade dos componentes.
 - EvidÃªncia: alteraÃ§Ã£o-base `48081e5` inspecionada junto dos arquivos `src/types/index.ts`.
+
+## 2026-04-08 â€” add local storage persistence hook
+
+- Foco da revisÃ£o: persistÃªncia dos dados e recuperaÃ§Ã£o apÃ³s recarregar a pÃ¡gina.
+- EvidÃªncia: alteraÃ§Ã£o-base `5deb1b2` inspecionada junto dos arquivos `src/hooks/useLocalStorage.ts`.
