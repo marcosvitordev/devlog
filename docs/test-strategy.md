@@ -20,3 +20,9 @@ Casos de teste e verificações manuais associados aos incrementos do DevLog. Ca
 - CenÃ¡rio: exercitar entradas vazias, limites e valores inesperados.
 - Escopo exercitado: `src/utils/date.ts`, partindo do incremento `d6a9f61`.
 - Resultado esperado: a funcionalidade responde de forma determinÃ­stica e sem perda de dados.
+
+## 2026-04-08 â€” add local storage persistence hook
+
+- CenÃ¡rio: recarregar a aplicaÃ§Ã£o e conferir a persistÃªncia do estado.
+- Escopo exercitado: `src/hooks/useLocalStorage.ts`, partindo do incremento `5deb1b2`.
+- Resultado esperado: a funcionalidade responde de forma determinÃ­stica e sem perda de dados.
