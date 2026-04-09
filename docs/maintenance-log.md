@@ -17,3 +17,8 @@ Pequenos acompanhamentos de manutenção, compatibilidade e operação local reg
 
 - VerificaÃ§Ã£o: nomes, imports e estrutura de pastas permanecem previsÃ­veis.
 - Acompanhamento: `src/utils/date.ts` permaneceu consistente apÃ³s o incremento `d6a9f61`.
+
+## 2026-04-08 â€” add local storage persistence hook
+
+- VerificaÃ§Ã£o: o comportamento nÃ£o depende de credenciais ou serviÃ§os externos.
+- Acompanhamento: `src/hooks/useLocalStorage.ts` permaneceu consistente apÃ³s o incremento `5deb1b2`.
