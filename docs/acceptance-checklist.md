@@ -32,3 +32,9 @@ Critérios objetivos usados para considerar cada incremento funcional, compreens
 - [x] o resultado permanece legÃ­vel nos temas claro e escuro.
 - [x] A mudanÃ§a em `src/utils/date.ts` possui resultado visÃ­vel ou verificÃ¡vel.
 - [x] O checkpoint `d6a9f61` pode ser rastreado pelo histÃ³rico.
+
+## 2026-04-08 â€” add local storage persistence hook
+
+- [x] o layout nÃ£o cria rolagem horizontal em telas pequenas.
+- [x] A mudanÃ§a em `src/hooks/useLocalStorage.ts` possui resultado visÃ­vel ou verificÃ¡vel.
+- [x] O checkpoint `5deb1b2` pode ser rastreado pelo histÃ³rico.
