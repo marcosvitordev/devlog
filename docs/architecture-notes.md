@@ -27,3 +27,8 @@ Notas sobre limites de componentes, fluxo de dados e escolhas de implementação
 
 - Limite observado: tipos de domÃ­nio sÃ£o reutilizados sem duplicar contratos.
 - RelaÃ§Ã£o com o cÃ³digo: `src/utils/date.ts` concentra a responsabilidade introduzida em `d6a9f61`.
+
+## 2026-04-08 â€” add local storage persistence hook
+
+- Limite observado: efeitos externos ficam isolados em hooks e operaÃ§Ãµes explÃ­citas.
+- RelaÃ§Ã£o com o cÃ³digo: `src/hooks/useLocalStorage.ts` concentra a responsabilidade introduzida em `5deb1b2`.
