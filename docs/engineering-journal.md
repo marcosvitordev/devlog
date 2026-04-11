@@ -37,3 +37,8 @@ Registro dos checkpoints de implementação do DevLog. As notas explicam como ca
 
 - Checkpoint: o incremento **add local storage persistence hook** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
 - Escopo principal revisado: `src/hooks/useLocalStorage.ts`.
+
+## 2026-04-11 â€” create reusable button component
+
+- Checkpoint: o incremento **create reusable button component** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
+- Escopo principal revisado: `src/components/ui/Button.tsx`.
