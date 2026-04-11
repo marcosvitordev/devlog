@@ -27,3 +27,8 @@ Revisões técnicas realizadas durante a evolução demonstrativa do projeto, co
 
 - Foco da revisÃ£o: persistÃªncia dos dados e recuperaÃ§Ã£o apÃ³s recarregar a pÃ¡gina.
 - EvidÃªncia: alteraÃ§Ã£o-base `5deb1b2` inspecionada junto dos arquivos `src/hooks/useLocalStorage.ts`.
+
+## 2026-04-11 â€” create reusable button component
+
+- Foco da revisÃ£o: navegaÃ§Ã£o por teclado, foco visÃ­vel e semÃ¢ntica acessÃ­vel.
+- EvidÃªncia: alteraÃ§Ã£o-base `1425d5f` inspecionada junto dos arquivos `src/components/ui/Button.tsx`.
