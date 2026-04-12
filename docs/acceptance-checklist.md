@@ -38,3 +38,9 @@ Critérios objetivos usados para considerar cada incremento funcional, compreens
 - [x] o layout nÃ£o cria rolagem horizontal em telas pequenas.
 - [x] A mudanÃ§a em `src/hooks/useLocalStorage.ts` possui resultado visÃ­vel ou verificÃ¡vel.
 - [x] O checkpoint `5deb1b2` pode ser rastreado pelo histÃ³rico.
+
+## 2026-04-12 â€” create reusable card component
+
+- [x] os dados continuam disponÃ­veis apÃ³s atualizar o navegador.
+- [x] A mudanÃ§a em `src/components/ui/Card.tsx` possui resultado visÃ­vel ou verificÃ¡vel.
+- [x] O checkpoint `95f697e` pode ser rastreado pelo histÃ³rico.
