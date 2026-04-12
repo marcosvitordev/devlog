@@ -42,3 +42,8 @@ Registro dos checkpoints de implementação do DevLog. As notas explicam como ca
 
 - Checkpoint: o incremento **create reusable button component** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
 - Escopo principal revisado: `src/components/ui/Button.tsx`.
+
+## 2026-04-12 â€” create reusable card component
+
+- Checkpoint: o incremento **create reusable card component** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
+- Escopo principal revisado: `src/components/ui/Card.tsx`.
