@@ -32,3 +32,8 @@ Notas sobre limites de componentes, fluxo de dados e escolhas de implementação
 
 - Limite observado: efeitos externos ficam isolados em hooks e operaÃ§Ãµes explÃ­citas.
 - RelaÃ§Ã£o com o cÃ³digo: `src/hooks/useLocalStorage.ts` concentra a responsabilidade introduzida em `5deb1b2`.
+
+## 2026-04-12 â€” create reusable card component
+
+- Limite observado: utilitÃ¡rios puros concentram cÃ¡lculos que podem ser testados.
+- RelaÃ§Ã£o com o cÃ³digo: `src/components/ui/Card.tsx` concentra a responsabilidade introduzida em `95f697e`.
