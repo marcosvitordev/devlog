@@ -32,3 +32,8 @@ Revisões técnicas realizadas durante a evolução demonstrativa do projeto, co
 
 - Foco da revisÃ£o: navegaÃ§Ã£o por teclado, foco visÃ­vel e semÃ¢ntica acessÃ­vel.
 - EvidÃªncia: alteraÃ§Ã£o-base `1425d5f` inspecionada junto dos arquivos `src/components/ui/Button.tsx`.
+
+## 2026-04-14 â€” add accessible modal component
+
+- Foco da revisÃ£o: estados vazios, limites de entrada e mensagens de feedback.
+- EvidÃªncia: alteraÃ§Ã£o-base `279af9e` inspecionada junto dos arquivos `src/components/ui/Modal.tsx`.
