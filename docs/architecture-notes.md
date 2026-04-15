@@ -37,3 +37,8 @@ Notas sobre limites de componentes, fluxo de dados e escolhas de implementação
 
 - Limite observado: utilitÃ¡rios puros concentram cÃ¡lculos que podem ser testados.
 - RelaÃ§Ã£o com o cÃ³digo: `src/components/ui/Card.tsx` concentra a responsabilidade introduzida em `95f697e`.
+
+## 2026-04-14 â€” add accessible modal component
+
+- Limite observado: estado permanece no contexto e apresentaÃ§Ã£o fica nos componentes.
+- RelaÃ§Ã£o com o cÃ³digo: `src/components/ui/Modal.tsx` concentra a responsabilidade introduzida em `279af9e`.
