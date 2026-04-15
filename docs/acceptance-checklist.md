@@ -44,3 +44,9 @@ Critérios objetivos usados para considerar cada incremento funcional, compreens
 - [x] os dados continuam disponÃ­veis apÃ³s atualizar o navegador.
 - [x] A mudanÃ§a em `src/components/ui/Card.tsx` possui resultado visÃ­vel ou verificÃ¡vel.
 - [x] O checkpoint `95f697e` pode ser rastreado pelo histÃ³rico.
+
+## 2026-04-14 â€” add accessible modal component
+
+- [x] a aÃ§Ã£o principal pode ser concluÃ­da sem instruÃ§Ãµes externas.
+- [x] A mudanÃ§a em `src/components/ui/Modal.tsx` possui resultado visÃ­vel ou verificÃ¡vel.
+- [x] O checkpoint `279af9e` pode ser rastreado pelo histÃ³rico.
