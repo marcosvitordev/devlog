@@ -22,3 +22,8 @@ Pequenos acompanhamentos de manutenção, compatibilidade e operação local reg
 
 - VerificaÃ§Ã£o: o comportamento nÃ£o depende de credenciais ou serviÃ§os externos.
 - Acompanhamento: `src/hooks/useLocalStorage.ts` permaneceu consistente apÃ³s o incremento `5deb1b2`.
+
+## 2026-04-14 â€” add accessible modal component
+
+- VerificaÃ§Ã£o: dependÃªncias e scripts continuam coerentes com o build de produÃ§Ã£o.
+- Acompanhamento: `src/components/ui/Modal.tsx` permaneceu consistente apÃ³s o incremento `279af9e`.
