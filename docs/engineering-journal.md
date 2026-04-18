@@ -52,3 +52,8 @@ Registro dos checkpoints de implementação do DevLog. As notas explicam como ca
 
 - Checkpoint: o incremento **add accessible modal component** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
 - Escopo principal revisado: `src/components/ui/Modal.tsx`.
+
+## 2026-04-18 â€” create application shell
+
+- Checkpoint: o incremento **create application shell** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
+- Escopo principal revisado: `src/App.tsx`, `src/components/layout/AppShell.tsx`, `src/main.tsx`.
