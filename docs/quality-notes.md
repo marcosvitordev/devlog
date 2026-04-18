@@ -37,3 +37,8 @@ Revisões técnicas realizadas durante a evolução demonstrativa do projeto, co
 
 - Foco da revisÃ£o: estados vazios, limites de entrada e mensagens de feedback.
 - EvidÃªncia: alteraÃ§Ã£o-base `279af9e` inspecionada junto dos arquivos `src/components/ui/Modal.tsx`.
+
+## 2026-04-18 â€” create application shell
+
+- Foco da revisÃ£o: separaÃ§Ã£o de responsabilidades e legibilidade dos componentes.
+- EvidÃªncia: alteraÃ§Ã£o-base `eeb4d0a` inspecionada junto dos arquivos `src/App.tsx`, `src/components/layout/AppShell.tsx`, `src/main.tsx`.
