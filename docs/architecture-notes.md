@@ -42,3 +42,8 @@ Notas sobre limites de componentes, fluxo de dados e escolhas de implementação
 
 - Limite observado: estado permanece no contexto e apresentaÃ§Ã£o fica nos componentes.
 - RelaÃ§Ã£o com o cÃ³digo: `src/components/ui/Modal.tsx` concentra a responsabilidade introduzida em `279af9e`.
+
+## 2026-04-19 â€” add navigation sidebar
+
+- Limite observado: efeitos externos ficam isolados em hooks e operaÃ§Ãµes explÃ­citas.
+- RelaÃ§Ã£o com o cÃ³digo: `src/App.tsx`, `src/components/layout/AppShell.tsx`, `src/components/layout/Sidebar.tsx` concentra a responsabilidade introduzida em `fe5dfd7`.
