@@ -32,3 +32,9 @@ Casos de teste e verificações manuais associados aos incrementos do DevLog. Ca
 - CenÃ¡rio: verificar que filtros e ordenaÃ§Ã£o preservam os dados originais.
 - Escopo exercitado: `src/components/ui/Card.tsx`, partindo do incremento `95f697e`.
 - Resultado esperado: a funcionalidade responde de forma determinÃ­stica e sem perda de dados.
+
+## 2026-04-18 â€” create application shell
+
+- CenÃ¡rio: exercitar entradas vazias, limites e valores inesperados.
+- Escopo exercitado: `src/App.tsx`, `src/components/layout/AppShell.tsx`, `src/main.tsx`, partindo do incremento `eeb4d0a`.
+- Resultado esperado: a funcionalidade responde de forma determinÃ­stica e sem perda de dados.
