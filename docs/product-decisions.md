@@ -17,3 +17,8 @@ Decisões de produto e arquitetura que orientaram a construção incremental do 
 
 - DecisÃ£o: manter **create reusable button component** como uma etapa independente na evoluÃ§Ã£o do DevLog.
 - Motivo: facilitar testes e futuras mudanÃ§as sem regressÃµes, sem esconder o contexto da mudanÃ§a original `1425d5f`.
+
+## 2026-04-18 â€” create application shell
+
+- DecisÃ£o: manter **create application shell** como uma etapa independente na evoluÃ§Ã£o do DevLog.
+- Motivo: manter o fluxo principal simples para uso cotidiano, sem esconder o contexto da mudanÃ§a original `eeb4d0a`.
