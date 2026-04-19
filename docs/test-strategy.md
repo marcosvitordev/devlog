@@ -38,3 +38,9 @@ Casos de teste e verificações manuais associados aos incrementos do DevLog. Ca
 - CenÃ¡rio: exercitar entradas vazias, limites e valores inesperados.
 - Escopo exercitado: `src/App.tsx`, `src/components/layout/AppShell.tsx`, `src/main.tsx`, partindo do incremento `eeb4d0a`.
 - Resultado esperado: a funcionalidade responde de forma determinÃ­stica e sem perda de dados.
+
+## 2026-04-19 â€” add navigation sidebar
+
+- CenÃ¡rio: recarregar a aplicaÃ§Ã£o e conferir a persistÃªncia do estado.
+- Escopo exercitado: `src/App.tsx`, `src/components/layout/AppShell.tsx`, `src/components/layout/Sidebar.tsx`, partindo do incremento `fe5dfd7`.
+- Resultado esperado: a funcionalidade responde de forma determinÃ­stica e sem perda de dados.
