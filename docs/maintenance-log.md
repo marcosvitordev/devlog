@@ -27,3 +27,8 @@ Pequenos acompanhamentos de manutenção, compatibilidade e operação local reg
 
 - VerificaÃ§Ã£o: dependÃªncias e scripts continuam coerentes com o build de produÃ§Ã£o.
 - Acompanhamento: `src/components/ui/Modal.tsx` permaneceu consistente apÃ³s o incremento `279af9e`.
+
+## 2026-04-18 â€” create application shell
+
+- VerificaÃ§Ã£o: nomes, imports e estrutura de pastas permanecem previsÃ­veis.
+- Acompanhamento: `src/App.tsx`, `src/components/layout/AppShell.tsx`, `src/main.tsx` permaneceu consistente apÃ³s o incremento `eeb4d0a`.
