@@ -1,14 +1,16 @@
+import { useState } from 'react'
 import { AppShell } from './components/layout/AppShell'
+import type { Page } from './types'
 
 export default function App() {
+  const [page, setPage] = useState<Page>('dashboard')
   return (
-    <AppShell>
+    <AppShell page={page} onNavigate={setPage}>
       <div className="py-20 text-center">
         <p className="mb-2 text-sm font-bold uppercase tracking-[0.2em] text-indigo-600">Developer Activity Journal</p>
-        <h1 className="text-4xl font-black text-slate-950 dark:text-white">Bem-vindo ao DevLog</h1>
+        <h1 className="text-4xl font-black text-slate-950 dark:text-white">{page === 'dashboard' ? 'Bem-vindo ao DevLog' : 'Em construção'}</h1>
         <p className="mx-auto mt-4 max-w-xl text-slate-500">Registre o que você constrói, aprende e explora em um só lugar.</p>
       </div>
     </AppShell>
   )
 }
-
