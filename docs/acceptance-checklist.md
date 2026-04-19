@@ -50,3 +50,9 @@ Critérios objetivos usados para considerar cada incremento funcional, compreens
 - [x] a aÃ§Ã£o principal pode ser concluÃ­da sem instruÃ§Ãµes externas.
 - [x] A mudanÃ§a em `src/components/ui/Modal.tsx` possui resultado visÃ­vel ou verificÃ¡vel.
 - [x] O checkpoint `279af9e` pode ser rastreado pelo histÃ³rico.
+
+## 2026-04-18 â€” create application shell
+
+- [x] o resultado permanece legÃ­vel nos temas claro e escuro.
+- [x] A mudanÃ§a em `src/App.tsx`, `src/components/layout/AppShell.tsx`, `src/main.tsx` possui resultado visÃ­vel ou verificÃ¡vel.
+- [x] O checkpoint `eeb4d0a` pode ser rastreado pelo histÃ³rico.
