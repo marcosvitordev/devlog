@@ -57,3 +57,8 @@ Registro dos checkpoints de implementação do DevLog. As notas explicam como ca
 
 - Checkpoint: o incremento **create application shell** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
 - Escopo principal revisado: `src/App.tsx`, `src/components/layout/AppShell.tsx`, `src/main.tsx`.
+
+## 2026-04-19 â€” add navigation sidebar
+
+- Checkpoint: o incremento **add navigation sidebar** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
+- Escopo principal revisado: `src/App.tsx`, `src/components/layout/AppShell.tsx`, `src/components/layout/Sidebar.tsx`.
