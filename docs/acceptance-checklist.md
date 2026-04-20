@@ -56,3 +56,9 @@ Critérios objetivos usados para considerar cada incremento funcional, compreens
 - [x] o resultado permanece legÃ­vel nos temas claro e escuro.
 - [x] A mudanÃ§a em `src/App.tsx`, `src/components/layout/AppShell.tsx`, `src/main.tsx` possui resultado visÃ­vel ou verificÃ¡vel.
 - [x] O checkpoint `eeb4d0a` pode ser rastreado pelo histÃ³rico.
+
+## 2026-04-20 â€” add contextual application header
+
+- [x] mensagens e estados vazios explicam o prÃ³ximo passo.
+- [x] A mudanÃ§a em `src/App.tsx`, `src/components/layout/AppShell.tsx`, `src/components/layout/Header.tsx` possui resultado visÃ­vel ou verificÃ¡vel.
+- [x] O checkpoint `cb516f9` pode ser rastreado pelo histÃ³rico.
