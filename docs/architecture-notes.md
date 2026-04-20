@@ -47,3 +47,8 @@ Notas sobre limites de componentes, fluxo de dados e escolhas de implementação
 
 - Limite observado: efeitos externos ficam isolados em hooks e operaÃ§Ãµes explÃ­citas.
 - RelaÃ§Ã£o com o cÃ³digo: `src/App.tsx`, `src/components/layout/AppShell.tsx`, `src/components/layout/Sidebar.tsx` concentra a responsabilidade introduzida em `fe5dfd7`.
+
+## 2026-04-20 â€” add contextual application header
+
+- Limite observado: componentes reutilizÃ¡veis recebem dados por propriedades claras.
+- RelaÃ§Ã£o com o cÃ³digo: `src/App.tsx`, `src/components/layout/AppShell.tsx`, `src/components/layout/Header.tsx` concentra a responsabilidade introduzida em `cb516f9`.
