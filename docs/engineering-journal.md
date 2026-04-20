@@ -62,3 +62,8 @@ Registro dos checkpoints de implementação do DevLog. As notas explicam como ca
 
 - Checkpoint: o incremento **add navigation sidebar** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
 - Escopo principal revisado: `src/App.tsx`, `src/components/layout/AppShell.tsx`, `src/components/layout/Sidebar.tsx`.
+
+## 2026-04-20 â€” add contextual application header
+
+- Checkpoint: o incremento **add contextual application header** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
+- Escopo principal revisado: `src/App.tsx`, `src/components/layout/AppShell.tsx`, `src/components/layout/Header.tsx`.
