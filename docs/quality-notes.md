@@ -47,3 +47,8 @@ Revisões técnicas realizadas durante a evolução demonstrativa do projeto, co
 
 - Foco da revisÃ£o: persistÃªncia dos dados e recuperaÃ§Ã£o apÃ³s recarregar a pÃ¡gina.
 - EvidÃªncia: alteraÃ§Ã£o-base `cb516f9` inspecionada junto dos arquivos `src/App.tsx`, `src/components/layout/AppShell.tsx`, `src/components/layout/Header.tsx`.
+
+## 2026-04-21 â€” add responsive mobile navigation
+
+- Foco da revisÃ£o: navegaÃ§Ã£o por teclado, foco visÃ­vel e semÃ¢ntica acessÃ­vel.
+- EvidÃªncia: alteraÃ§Ã£o-base `490f313` inspecionada junto dos arquivos `src/components/layout/AppShell.tsx`.
