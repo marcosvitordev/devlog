@@ -67,3 +67,8 @@ Registro dos checkpoints de implementação do DevLog. As notas explicam como ca
 
 - Checkpoint: o incremento **add contextual application header** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
 - Escopo principal revisado: `src/App.tsx`, `src/components/layout/AppShell.tsx`, `src/components/layout/Header.tsx`.
+
+## 2026-04-21 â€” add responsive mobile navigation
+
+- Checkpoint: o incremento **add responsive mobile navigation** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
+- Escopo principal revisado: `src/components/layout/AppShell.tsx`.
