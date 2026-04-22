@@ -50,3 +50,9 @@ Casos de teste e verificações manuais associados aos incrementos do DevLog. Ca
 - CenÃ¡rio: confirmar o caminho feliz e o feedback exibido ao usuÃ¡rio.
 - Escopo exercitado: `src/hooks/useTheme.ts`, partindo do incremento `0fcb139`.
 - Resultado esperado: a funcionalidade responde de forma determinÃ­stica e sem perda de dados.
+
+## 2026-04-22 â€” implement persistent theme hook
+
+- CenÃ¡rio: confirmar o caminho feliz e o feedback exibido ao usuÃ¡rio.
+- Escopo exercitado: `src/hooks/useTheme.ts`, partindo do incremento `0fcb139`.
+- Resultado esperado: a funcionalidade responde de forma determinÃ­stica e sem perda de dados.
