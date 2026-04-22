@@ -62,3 +62,9 @@ Critérios objetivos usados para considerar cada incremento funcional, compreens
 - [x] mensagens e estados vazios explicam o prÃ³ximo passo.
 - [x] A mudanÃ§a em `src/App.tsx`, `src/components/layout/AppShell.tsx`, `src/components/layout/Header.tsx` possui resultado visÃ­vel ou verificÃ¡vel.
 - [x] O checkpoint `cb516f9` pode ser rastreado pelo histÃ³rico.
+
+## 2026-04-21 â€” add responsive mobile navigation
+
+- [x] os dados continuam disponÃ­veis apÃ³s atualizar o navegador.
+- [x] A mudanÃ§a em `src/components/layout/AppShell.tsx` possui resultado visÃ­vel ou verificÃ¡vel.
+- [x] O checkpoint `490f313` pode ser rastreado pelo histÃ³rico.
