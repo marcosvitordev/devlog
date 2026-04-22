@@ -32,3 +32,8 @@ Pequenos acompanhamentos de manutenção, compatibilidade e operação local reg
 
 - VerificaÃ§Ã£o: nomes, imports e estrutura de pastas permanecem previsÃ­veis.
 - Acompanhamento: `src/App.tsx`, `src/components/layout/AppShell.tsx`, `src/main.tsx` permaneceu consistente apÃ³s o incremento `eeb4d0a`.
+
+## 2026-04-21 â€” add responsive mobile navigation
+
+- VerificaÃ§Ã£o: a documentaÃ§Ã£o acompanha o comportamento entregue.
+- Acompanhamento: `src/components/layout/AppShell.tsx` permaneceu consistente apÃ³s o incremento `490f313`.
