@@ -37,3 +37,8 @@ Pequenos acompanhamentos de manutenção, compatibilidade e operação local reg
 
 - VerificaÃ§Ã£o: a documentaÃ§Ã£o acompanha o comportamento entregue.
 - Acompanhamento: `src/components/layout/AppShell.tsx` permaneceu consistente apÃ³s o incremento `490f313`.
+
+## 2026-04-22 â€” implement persistent theme hook
+
+- VerificaÃ§Ã£o: dependÃªncias e scripts continuam coerentes com o build de produÃ§Ã£o.
+- Acompanhamento: `src/hooks/useTheme.ts` permaneceu consistente apÃ³s o incremento `0fcb139`.
