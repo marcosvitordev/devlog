@@ -68,3 +68,9 @@ Critérios objetivos usados para considerar cada incremento funcional, compreens
 - [x] os dados continuam disponÃ­veis apÃ³s atualizar o navegador.
 - [x] A mudanÃ§a em `src/components/layout/AppShell.tsx` possui resultado visÃ­vel ou verificÃ¡vel.
 - [x] O checkpoint `490f313` pode ser rastreado pelo histÃ³rico.
+
+## 2026-04-22 â€” implement persistent theme hook
+
+- [x] a aÃ§Ã£o principal pode ser concluÃ­da sem instruÃ§Ãµes externas.
+- [x] A mudanÃ§a em `src/hooks/useTheme.ts` possui resultado visÃ­vel ou verificÃ¡vel.
+- [x] O checkpoint `0fcb139` pode ser rastreado pelo histÃ³rico.
