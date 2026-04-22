@@ -72,3 +72,8 @@ Registro dos checkpoints de implementação do DevLog. As notas explicam como ca
 
 - Checkpoint: o incremento **add responsive mobile navigation** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
 - Escopo principal revisado: `src/components/layout/AppShell.tsx`.
+
+## 2026-04-22 â€” implement persistent theme hook
+
+- Checkpoint: o incremento **implement persistent theme hook** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
+- Escopo principal revisado: `src/hooks/useTheme.ts`.
