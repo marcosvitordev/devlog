@@ -77,3 +77,8 @@ Registro dos checkpoints de implementação do DevLog. As notas explicam como ca
 
 - Checkpoint: o incremento **implement persistent theme hook** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
 - Escopo principal revisado: `src/hooks/useTheme.ts`.
+
+## 2026-04-23 â€” add light and dark theme control
+
+- Checkpoint: o incremento **add light and dark theme control** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
+- Escopo principal revisado: `src/components/layout/AppShell.tsx`, `src/components/ui/ThemeToggle.tsx`.
