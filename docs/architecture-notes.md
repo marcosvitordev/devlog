@@ -57,3 +57,8 @@ Notas sobre limites de componentes, fluxo de dados e escolhas de implementação
 
 - Limite observado: estado permanece no contexto e apresentaÃ§Ã£o fica nos componentes.
 - RelaÃ§Ã£o com o cÃ³digo: `src/hooks/useTheme.ts` concentra a responsabilidade introduzida em `0fcb139`.
+
+## 2026-04-23 â€” add light and dark theme control
+
+- Limite observado: tipos de domÃ­nio sÃ£o reutilizados sem duplicar contratos.
+- RelaÃ§Ã£o com o cÃ³digo: `src/components/layout/AppShell.tsx`, `src/components/ui/ThemeToggle.tsx` concentra a responsabilidade introduzida em `2f34754`.
