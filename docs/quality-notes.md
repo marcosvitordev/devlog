@@ -52,3 +52,8 @@ Revisões técnicas realizadas durante a evolução demonstrativa do projeto, co
 
 - Foco da revisÃ£o: navegaÃ§Ã£o por teclado, foco visÃ­vel e semÃ¢ntica acessÃ­vel.
 - EvidÃªncia: alteraÃ§Ã£o-base `490f313` inspecionada junto dos arquivos `src/components/layout/AppShell.tsx`.
+
+## 2026-04-23 â€” add light and dark theme control
+
+- Foco da revisÃ£o: estados vazios, limites de entrada e mensagens de feedback.
+- EvidÃªncia: alteraÃ§Ã£o-base `2f34754` inspecionada junto dos arquivos `src/components/layout/AppShell.tsx`, `src/components/ui/ThemeToggle.tsx`.
