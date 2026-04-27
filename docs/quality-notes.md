@@ -57,3 +57,8 @@ Revisões técnicas realizadas durante a evolução demonstrativa do projeto, co
 
 - Foco da revisÃ£o: estados vazios, limites de entrada e mensagens de feedback.
 - EvidÃªncia: alteraÃ§Ã£o-base `2f34754` inspecionada junto dos arquivos `src/components/layout/AppShell.tsx`, `src/components/ui/ThemeToggle.tsx`.
+
+## 2026-04-27 â€” add realistic starter data
+
+- Foco da revisÃ£o: separaÃ§Ã£o de responsabilidades e legibilidade dos componentes.
+- EvidÃªncia: alteraÃ§Ã£o-base `c443564` inspecionada junto dos arquivos `src/data/seed.ts`.
