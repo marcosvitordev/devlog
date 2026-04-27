@@ -82,3 +82,8 @@ Registro dos checkpoints de implementação do DevLog. As notas explicam como ca
 
 - Checkpoint: o incremento **add light and dark theme control** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
 - Escopo principal revisado: `src/components/layout/AppShell.tsx`, `src/components/ui/ThemeToggle.tsx`.
+
+## 2026-04-27 â€” add realistic starter data
+
+- Checkpoint: o incremento **add realistic starter data** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
+- Escopo principal revisado: `src/data/seed.ts`.
