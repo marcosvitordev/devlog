@@ -87,3 +87,8 @@ Registro dos checkpoints de implementação do DevLog. As notas explicam como ca
 
 - Checkpoint: o incremento **add realistic starter data** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
 - Escopo principal revisado: `src/data/seed.ts`.
+
+## 2026-04-28 â€” add project activity statistics
+
+- Checkpoint: o incremento **add project activity statistics** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
+- Escopo principal revisado: `src/components/dashboard/StatCard.tsx`, `src/utils/stats.ts`.
