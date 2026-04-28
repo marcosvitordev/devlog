@@ -74,3 +74,9 @@ Critérios objetivos usados para considerar cada incremento funcional, compreens
 - [x] a aÃ§Ã£o principal pode ser concluÃ­da sem instruÃ§Ãµes externas.
 - [x] A mudanÃ§a em `src/hooks/useTheme.ts` possui resultado visÃ­vel ou verificÃ¡vel.
 - [x] O checkpoint `0fcb139` pode ser rastreado pelo histÃ³rico.
+
+## 2026-04-27 â€” add realistic starter data
+
+- [x] o layout nÃ£o cria rolagem horizontal em telas pequenas.
+- [x] A mudanÃ§a em `src/data/seed.ts` possui resultado visÃ­vel ou verificÃ¡vel.
+- [x] O checkpoint `c443564` pode ser rastreado pelo histÃ³rico.
