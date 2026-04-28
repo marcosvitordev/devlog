@@ -27,3 +27,8 @@ Decisões de produto e arquitetura que orientaram a construção incremental do 
 
 - DecisÃ£o: manter **add responsive mobile navigation** como uma etapa independente na evoluÃ§Ã£o do DevLog.
 - Motivo: priorizar armazenamento local e controle dos dados pelo usuÃ¡rio, sem esconder o contexto da mudanÃ§a original `490f313`.
+
+## 2026-04-27 â€” add realistic starter data
+
+- DecisÃ£o: manter **add realistic starter data** como uma etapa independente na evoluÃ§Ã£o do DevLog.
+- Motivo: preservar uma experiÃªncia consistente entre pÃ¡ginas, sem esconder o contexto da mudanÃ§a original `c443564`.
