@@ -62,3 +62,8 @@ Notas sobre limites de componentes, fluxo de dados e escolhas de implementação
 
 - Limite observado: tipos de domÃ­nio sÃ£o reutilizados sem duplicar contratos.
 - RelaÃ§Ã£o com o cÃ³digo: `src/components/layout/AppShell.tsx`, `src/components/ui/ThemeToggle.tsx` concentra a responsabilidade introduzida em `2f34754`.
+
+## 2026-04-28 â€” add project activity statistics
+
+- Limite observado: componentes reutilizÃ¡veis recebem dados por propriedades claras.
+- RelaÃ§Ã£o com o cÃ³digo: `src/components/dashboard/StatCard.tsx`, `src/utils/stats.ts` concentra a responsabilidade introduzida em `c9b47dd`.
