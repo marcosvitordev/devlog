@@ -80,3 +80,9 @@ Critérios objetivos usados para considerar cada incremento funcional, compreens
 - [x] o layout nÃ£o cria rolagem horizontal em telas pequenas.
 - [x] A mudanÃ§a em `src/data/seed.ts` possui resultado visÃ­vel ou verificÃ¡vel.
 - [x] O checkpoint `c443564` pode ser rastreado pelo histÃ³rico.
+
+## 2026-04-28 â€” add project activity statistics
+
+- [x] mensagens e estados vazios explicam o prÃ³ximo passo.
+- [x] A mudanÃ§a em `src/components/dashboard/StatCard.tsx`, `src/utils/stats.ts` possui resultado visÃ­vel ou verificÃ¡vel.
+- [x] O checkpoint `c9b47dd` pode ser rastreado pelo histÃ³rico.
