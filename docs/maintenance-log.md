@@ -42,3 +42,8 @@ Pequenos acompanhamentos de manutenção, compatibilidade e operação local reg
 
 - VerificaÃ§Ã£o: dependÃªncias e scripts continuam coerentes com o build de produÃ§Ã£o.
 - Acompanhamento: `src/hooks/useTheme.ts` permaneceu consistente apÃ³s o incremento `0fcb139`.
+
+## 2026-04-28 â€” add project activity statistics
+
+- VerificaÃ§Ã£o: artefatos gerados continuam ignorados pelo repositÃ³rio.
+- Acompanhamento: `src/components/dashboard/StatCard.tsx`, `src/utils/stats.ts` permaneceu consistente apÃ³s o incremento `c9b47dd`.
