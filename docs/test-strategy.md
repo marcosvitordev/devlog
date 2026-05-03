@@ -62,3 +62,9 @@ Casos de teste e verificações manuais associados aos incrementos do DevLog. Ca
 - CenÃ¡rio: repetir a interaÃ§Ã£o com teclado e em viewport reduzida.
 - Escopo exercitado: `src/components/dashboard/StatCard.tsx`, `src/utils/stats.ts`, partindo do incremento `c9b47dd`.
 - Resultado esperado: a funcionalidade responde de forma determinÃ­stica e sem perda de dados.
+
+## 2026-05-03 â€” create dashboard overview
+
+- CenÃ¡rio: verificar que filtros e ordenaÃ§Ã£o preservam os dados originais.
+- Escopo exercitado: `src/App.tsx`, `src/pages/Dashboard.tsx`, partindo do incremento `28ec32a`.
+- Resultado esperado: a funcionalidade responde de forma determinÃ­stica e sem perda de dados.
