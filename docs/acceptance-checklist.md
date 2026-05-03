@@ -86,3 +86,9 @@ Critérios objetivos usados para considerar cada incremento funcional, compreens
 - [x] mensagens e estados vazios explicam o prÃ³ximo passo.
 - [x] A mudanÃ§a em `src/components/dashboard/StatCard.tsx`, `src/utils/stats.ts` possui resultado visÃ­vel ou verificÃ¡vel.
 - [x] O checkpoint `c9b47dd` pode ser rastreado pelo histÃ³rico.
+
+## 2026-05-03 â€” create dashboard overview
+
+- [x] os dados continuam disponÃ­veis apÃ³s atualizar o navegador.
+- [x] A mudanÃ§a em `src/App.tsx`, `src/pages/Dashboard.tsx` possui resultado visÃ­vel ou verificÃ¡vel.
+- [x] O checkpoint `28ec32a` pode ser rastreado pelo histÃ³rico.
