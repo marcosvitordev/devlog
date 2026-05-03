@@ -67,3 +67,8 @@ Notas sobre limites de componentes, fluxo de dados e escolhas de implementação
 
 - Limite observado: componentes reutilizÃ¡veis recebem dados por propriedades claras.
 - RelaÃ§Ã£o com o cÃ³digo: `src/components/dashboard/StatCard.tsx`, `src/utils/stats.ts` concentra a responsabilidade introduzida em `c9b47dd`.
+
+## 2026-05-03 â€” create dashboard overview
+
+- Limite observado: utilitÃ¡rios puros concentram cÃ¡lculos que podem ser testados.
+- RelaÃ§Ã£o com o cÃ³digo: `src/App.tsx`, `src/pages/Dashboard.tsx` concentra a responsabilidade introduzida em `28ec32a`.
