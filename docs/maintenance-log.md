@@ -47,3 +47,8 @@ Pequenos acompanhamentos de manutenção, compatibilidade e operação local reg
 
 - VerificaÃ§Ã£o: artefatos gerados continuam ignorados pelo repositÃ³rio.
 - Acompanhamento: `src/components/dashboard/StatCard.tsx`, `src/utils/stats.ts` permaneceu consistente apÃ³s o incremento `c9b47dd`.
+
+## 2026-05-03 â€” create dashboard overview
+
+- VerificaÃ§Ã£o: a documentaÃ§Ã£o acompanha o comportamento entregue.
+- Acompanhamento: `src/App.tsx`, `src/pages/Dashboard.tsx` permaneceu consistente apÃ³s o incremento `28ec32a`.
