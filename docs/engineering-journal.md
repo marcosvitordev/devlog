@@ -92,3 +92,8 @@ Registro dos checkpoints de implementação do DevLog. As notas explicam como ca
 
 - Checkpoint: o incremento **add project activity statistics** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
 - Escopo principal revisado: `src/components/dashboard/StatCard.tsx`, `src/utils/stats.ts`.
+
+## 2026-05-03 â€” create dashboard overview
+
+- Checkpoint: o incremento **create dashboard overview** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
+- Escopo principal revisado: `src/App.tsx`, `src/pages/Dashboard.tsx`.
