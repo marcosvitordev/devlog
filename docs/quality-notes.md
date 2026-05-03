@@ -62,3 +62,8 @@ Revisões técnicas realizadas durante a evolução demonstrativa do projeto, co
 
 - Foco da revisÃ£o: separaÃ§Ã£o de responsabilidades e legibilidade dos componentes.
 - EvidÃªncia: alteraÃ§Ã£o-base `c443564` inspecionada junto dos arquivos `src/data/seed.ts`.
+
+## 2026-05-03 â€” create dashboard overview
+
+- Foco da revisÃ£o: persistÃªncia dos dados e recuperaÃ§Ã£o apÃ³s recarregar a pÃ¡gina.
+- EvidÃªncia: alteraÃ§Ã£o-base `28ec32a` inspecionada junto dos arquivos `src/App.tsx`, `src/pages/Dashboard.tsx`.
