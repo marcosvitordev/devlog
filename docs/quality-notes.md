@@ -67,3 +67,8 @@ Revisões técnicas realizadas durante a evolução demonstrativa do projeto, co
 
 - Foco da revisÃ£o: persistÃªncia dos dados e recuperaÃ§Ã£o apÃ³s recarregar a pÃ¡gina.
 - EvidÃªncia: alteraÃ§Ã£o-base `28ec32a` inspecionada junto dos arquivos `src/App.tsx`, `src/pages/Dashboard.tsx`.
+
+## 2026-05-07 â€” create projects gallery
+
+- Foco da revisÃ£o: navegaÃ§Ã£o por teclado, foco visÃ­vel e semÃ¢ntica acessÃ­vel.
+- EvidÃªncia: alteraÃ§Ã£o-base `139ddba` inspecionada junto dos arquivos `src/App.tsx`, `src/pages/Projects.tsx`.
