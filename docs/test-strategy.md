@@ -68,3 +68,9 @@ Casos de teste e verificações manuais associados aos incrementos do DevLog. Ca
 - CenÃ¡rio: verificar que filtros e ordenaÃ§Ã£o preservam os dados originais.
 - Escopo exercitado: `src/App.tsx`, `src/pages/Dashboard.tsx`, partindo do incremento `28ec32a`.
 - Resultado esperado: a funcionalidade responde de forma determinÃ­stica e sem perda de dados.
+
+## 2026-05-08 â€” add project form
+
+- CenÃ¡rio: exercitar entradas vazias, limites e valores inesperados.
+- Escopo exercitado: `src/components/projects/ProjectForm.tsx`, partindo do incremento `d924db1`.
+- Resultado esperado: a funcionalidade responde de forma determinÃ­stica e sem perda de dados.
