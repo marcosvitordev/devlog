@@ -72,3 +72,8 @@ Notas sobre limites de componentes, fluxo de dados e escolhas de implementação
 
 - Limite observado: utilitÃ¡rios puros concentram cÃ¡lculos que podem ser testados.
 - RelaÃ§Ã£o com o cÃ³digo: `src/App.tsx`, `src/pages/Dashboard.tsx` concentra a responsabilidade introduzida em `28ec32a`.
+
+## 2026-05-08 â€” add project form
+
+- Limite observado: tipos de domÃ­nio sÃ£o reutilizados sem duplicar contratos.
+- RelaÃ§Ã£o com o cÃ³digo: `src/components/projects/ProjectForm.tsx` concentra a responsabilidade introduzida em `d924db1`.
