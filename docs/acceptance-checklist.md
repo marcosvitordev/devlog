@@ -92,3 +92,9 @@ Critérios objetivos usados para considerar cada incremento funcional, compreens
 - [x] os dados continuam disponÃ­veis apÃ³s atualizar o navegador.
 - [x] A mudanÃ§a em `src/App.tsx`, `src/pages/Dashboard.tsx` possui resultado visÃ­vel ou verificÃ¡vel.
 - [x] O checkpoint `28ec32a` pode ser rastreado pelo histÃ³rico.
+
+## 2026-05-08 â€” add project form
+
+- [x] o resultado permanece legÃ­vel nos temas claro e escuro.
+- [x] A mudanÃ§a em `src/components/projects/ProjectForm.tsx` possui resultado visÃ­vel ou verificÃ¡vel.
+- [x] O checkpoint `d924db1` pode ser rastreado pelo histÃ³rico.
