@@ -72,3 +72,8 @@ Revisões técnicas realizadas durante a evolução demonstrativa do projeto, co
 
 - Foco da revisÃ£o: navegaÃ§Ã£o por teclado, foco visÃ­vel e semÃ¢ntica acessÃ­vel.
 - EvidÃªncia: alteraÃ§Ã£o-base `139ddba` inspecionada junto dos arquivos `src/App.tsx`, `src/pages/Projects.tsx`.
+
+## 2026-05-11 â€” implement project creation
+
+- Foco da revisÃ£o: estados vazios, limites de entrada e mensagens de feedback.
+- EvidÃªncia: alteraÃ§Ã£o-base `5d4d16d` inspecionada junto dos arquivos `src/context/DevLogContext.tsx`, `src/main.tsx`, `src/pages/Projects.tsx`.
