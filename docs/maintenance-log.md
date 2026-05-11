@@ -52,3 +52,8 @@ Pequenos acompanhamentos de manutenção, compatibilidade e operação local reg
 
 - VerificaÃ§Ã£o: a documentaÃ§Ã£o acompanha o comportamento entregue.
 - Acompanhamento: `src/App.tsx`, `src/pages/Dashboard.tsx` permaneceu consistente apÃ³s o incremento `28ec32a`.
+
+## 2026-05-11 â€” implement project creation
+
+- VerificaÃ§Ã£o: o comportamento nÃ£o depende de credenciais ou serviÃ§os externos.
+- Acompanhamento: `src/context/DevLogContext.tsx`, `src/main.tsx`, `src/pages/Projects.tsx` permaneceu consistente apÃ³s o incremento `5d4d16d`.
