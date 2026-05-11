@@ -107,3 +107,8 @@ Registro dos checkpoints de implementação do DevLog. As notas explicam como ca
 
 - Checkpoint: o incremento **add project form** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
 - Escopo principal revisado: `src/components/projects/ProjectForm.tsx`.
+
+## 2026-05-11 â€” implement project creation
+
+- Checkpoint: o incremento **implement project creation** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
+- Escopo principal revisado: `src/context/DevLogContext.tsx`, `src/main.tsx`, `src/pages/Projects.tsx`.
