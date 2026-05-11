@@ -77,3 +77,8 @@ Notas sobre limites de componentes, fluxo de dados e escolhas de implementação
 
 - Limite observado: tipos de domÃ­nio sÃ£o reutilizados sem duplicar contratos.
 - RelaÃ§Ã£o com o cÃ³digo: `src/components/projects/ProjectForm.tsx` concentra a responsabilidade introduzida em `d924db1`.
+
+## 2026-05-11 â€” implement project creation
+
+- Limite observado: efeitos externos ficam isolados em hooks e operaÃ§Ãµes explÃ­citas.
+- RelaÃ§Ã£o com o cÃ³digo: `src/context/DevLogContext.tsx`, `src/main.tsx`, `src/pages/Projects.tsx` concentra a responsabilidade introduzida em `5d4d16d`.
