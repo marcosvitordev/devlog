@@ -98,3 +98,9 @@ Critérios objetivos usados para considerar cada incremento funcional, compreens
 - [x] o resultado permanece legÃ­vel nos temas claro e escuro.
 - [x] A mudanÃ§a em `src/components/projects/ProjectForm.tsx` possui resultado visÃ­vel ou verificÃ¡vel.
 - [x] O checkpoint `d924db1` pode ser rastreado pelo histÃ³rico.
+
+## 2026-05-11 â€” implement project creation
+
+- [x] o layout nÃ£o cria rolagem horizontal em telas pequenas.
+- [x] A mudanÃ§a em `src/context/DevLogContext.tsx`, `src/main.tsx`, `src/pages/Projects.tsx` possui resultado visÃ­vel ou verificÃ¡vel.
+- [x] O checkpoint `5d4d16d` pode ser rastreado pelo histÃ³rico.
