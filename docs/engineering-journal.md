@@ -112,3 +112,8 @@ Registro dos checkpoints de implementação do DevLog. As notas explicam como ca
 
 - Checkpoint: o incremento **implement project creation** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
 - Escopo principal revisado: `src/context/DevLogContext.tsx`, `src/main.tsx`, `src/pages/Projects.tsx`.
+
+## 2026-05-12 â€” implement project editing
+
+- Checkpoint: o incremento **implement project editing** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
+- Escopo principal revisado: `src/context/DevLogContext.tsx`, `src/pages/Projects.tsx`.
