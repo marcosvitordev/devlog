@@ -8,6 +8,7 @@ import { todayISO } from '../utils/date'
 interface DevLogValue {
   projects: Project[]
   addProject: (data: ProjectInput) => void
+  updateProject: (id: string, data: ProjectInput) => void
 }
 
 const DevLogContext = createContext<DevLogValue | null>(null)
@@ -18,7 +19,8 @@ export function DevLogProvider({ children }: { children: ReactNode }) {
     const date = todayISO()
     setProjects((current) => [{ ...data, id: crypto.randomUUID(), createdAt: date, updatedAt: date }, ...current])
   }
-  return <DevLogContext.Provider value={{ projects, addProject }}>{children}</DevLogContext.Provider>
+  const updateProject = (id: string, data: ProjectInput) => setProjects((current) => current.map((project) => project.id === id ? { ...project, ...data, updatedAt: todayISO() } : project))
+  return <DevLogContext.Provider value={{ projects, addProject, updateProject }}>{children}</DevLogContext.Provider>
 }
 
 export function useDevLog() {
