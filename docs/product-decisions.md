@@ -37,3 +37,8 @@ Decisões de produto e arquitetura que orientaram a construção incremental do 
 
 - DecisÃ£o: manter **create projects gallery** como uma etapa independente na evoluÃ§Ã£o do DevLog.
 - Motivo: reduzir acoplamento e permitir evoluÃ§Ã£o incremental, sem esconder o contexto da mudanÃ§a original `139ddba`.
+
+## 2026-05-12 â€” implement project editing
+
+- DecisÃ£o: manter **implement project editing** como uma etapa independente na evoluÃ§Ã£o do DevLog.
+- Motivo: facilitar testes e futuras mudanÃ§as sem regressÃµes, sem esconder o contexto da mudanÃ§a original `6f04ad3`.
