@@ -57,3 +57,8 @@ Pequenos acompanhamentos de manutenção, compatibilidade e operação local reg
 
 - VerificaÃ§Ã£o: o comportamento nÃ£o depende de credenciais ou serviÃ§os externos.
 - Acompanhamento: `src/context/DevLogContext.tsx`, `src/main.tsx`, `src/pages/Projects.tsx` permaneceu consistente apÃ³s o incremento `5d4d16d`.
+
+## 2026-05-12 â€” implement project editing
+
+- VerificaÃ§Ã£o: artefatos gerados continuam ignorados pelo repositÃ³rio.
+- Acompanhamento: `src/context/DevLogContext.tsx`, `src/pages/Projects.tsx` permaneceu consistente apÃ³s o incremento `6f04ad3`.
