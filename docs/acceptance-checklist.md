@@ -104,3 +104,9 @@ Critérios objetivos usados para considerar cada incremento funcional, compreens
 - [x] o layout nÃ£o cria rolagem horizontal em telas pequenas.
 - [x] A mudanÃ§a em `src/context/DevLogContext.tsx`, `src/main.tsx`, `src/pages/Projects.tsx` possui resultado visÃ­vel ou verificÃ¡vel.
 - [x] O checkpoint `5d4d16d` pode ser rastreado pelo histÃ³rico.
+
+## 2026-05-12 â€” implement project editing
+
+- [x] mensagens e estados vazios explicam o prÃ³ximo passo.
+- [x] A mudanÃ§a em `src/context/DevLogContext.tsx`, `src/pages/Projects.tsx` possui resultado visÃ­vel ou verificÃ¡vel.
+- [x] O checkpoint `6f04ad3` pode ser rastreado pelo histÃ³rico.
