@@ -74,3 +74,9 @@ Casos de teste e verificações manuais associados aos incrementos do DevLog. Ca
 - CenÃ¡rio: exercitar entradas vazias, limites e valores inesperados.
 - Escopo exercitado: `src/components/projects/ProjectForm.tsx`, partindo do incremento `d924db1`.
 - Resultado esperado: a funcionalidade responde de forma determinÃ­stica e sem perda de dados.
+
+## 2026-05-12 â€” implement project editing
+
+- CenÃ¡rio: repetir a interaÃ§Ã£o com teclado e em viewport reduzida.
+- Escopo exercitado: `src/context/DevLogContext.tsx`, `src/pages/Projects.tsx`, partindo do incremento `6f04ad3`.
+- Resultado esperado: a funcionalidade responde de forma determinÃ­stica e sem perda de dados.
