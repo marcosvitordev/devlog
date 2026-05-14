@@ -9,6 +9,7 @@ interface DevLogValue {
   projects: Project[]
   addProject: (data: ProjectInput) => void
   updateProject: (id: string, data: ProjectInput) => void
+  deleteProject: (id: string) => void
 }
 
 const DevLogContext = createContext<DevLogValue | null>(null)
@@ -20,7 +21,8 @@ export function DevLogProvider({ children }: { children: ReactNode }) {
     setProjects((current) => [{ ...data, id: crypto.randomUUID(), createdAt: date, updatedAt: date }, ...current])
   }
   const updateProject = (id: string, data: ProjectInput) => setProjects((current) => current.map((project) => project.id === id ? { ...project, ...data, updatedAt: todayISO() } : project))
-  return <DevLogContext.Provider value={{ projects, addProject, updateProject }}>{children}</DevLogContext.Provider>
+  const deleteProject = (id: string) => setProjects((current) => current.filter((project) => project.id !== id))
+  return <DevLogContext.Provider value={{ projects, addProject, updateProject, deleteProject }}>{children}</DevLogContext.Provider>
 }
 
 export function useDevLog() {
