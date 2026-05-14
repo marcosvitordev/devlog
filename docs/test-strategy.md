@@ -80,3 +80,9 @@ Casos de teste e verificações manuais associados aos incrementos do DevLog. Ca
 - CenÃ¡rio: repetir a interaÃ§Ã£o com teclado e em viewport reduzida.
 - Escopo exercitado: `src/context/DevLogContext.tsx`, `src/pages/Projects.tsx`, partindo do incremento `6f04ad3`.
 - Resultado esperado: a funcionalidade responde de forma determinÃ­stica e sem perda de dados.
+
+## 2026-05-13 â€” add project deletion confirmation
+
+- CenÃ¡rio: verificar que filtros e ordenaÃ§Ã£o preservam os dados originais.
+- Escopo exercitado: `src/context/DevLogContext.tsx`, `src/pages/Projects.tsx`, partindo do incremento `6a572d2`.
+- Resultado esperado: a funcionalidade responde de forma determinÃ­stica e sem perda de dados.
