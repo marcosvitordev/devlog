@@ -82,3 +82,8 @@ Notas sobre limites de componentes, fluxo de dados e escolhas de implementação
 
 - Limite observado: efeitos externos ficam isolados em hooks e operaÃ§Ãµes explÃ­citas.
 - RelaÃ§Ã£o com o cÃ³digo: `src/context/DevLogContext.tsx`, `src/main.tsx`, `src/pages/Projects.tsx` concentra a responsabilidade introduzida em `5d4d16d`.
+
+## 2026-05-13 â€” add project deletion confirmation
+
+- Limite observado: utilitÃ¡rios puros concentram cÃ¡lculos que podem ser testados.
+- RelaÃ§Ã£o com o cÃ³digo: `src/context/DevLogContext.tsx`, `src/pages/Projects.tsx` concentra a responsabilidade introduzida em `6a572d2`.
