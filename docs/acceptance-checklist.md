@@ -110,3 +110,9 @@ Critérios objetivos usados para considerar cada incremento funcional, compreens
 - [x] mensagens e estados vazios explicam o prÃ³ximo passo.
 - [x] A mudanÃ§a em `src/context/DevLogContext.tsx`, `src/pages/Projects.tsx` possui resultado visÃ­vel ou verificÃ¡vel.
 - [x] O checkpoint `6f04ad3` pode ser rastreado pelo histÃ³rico.
+
+## 2026-05-15 â€” filter projects by status
+
+- [x] a aÃ§Ã£o principal pode ser concluÃ­da sem instruÃ§Ãµes externas.
+- [x] A mudanÃ§a em `src/pages/Projects.tsx` possui resultado visÃ­vel ou verificÃ¡vel.
+- [x] O checkpoint `5bb57d3` pode ser rastreado pelo histÃ³rico.
