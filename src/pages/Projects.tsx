@@ -4,7 +4,7 @@ import { useDevLog } from '../context/DevLogContext'
 import { Button } from '../components/ui/Button'
 import { Modal } from '../components/ui/Modal'
 import { ProjectForm } from '../components/projects/ProjectForm'
-import type { Project } from '../types'
+import type { Project, ProjectStatus } from '../types'
 
 const statusLabel = { planning: 'Planejamento', active: 'Ativo', paused: 'Pausado', completed: 'Concluído' }
 
@@ -13,9 +13,11 @@ export function Projects() {
   const [formOpen, setFormOpen] = useState(false)
   const [editing, setEditing] = useState<Project | undefined>()
   const [deleting, setDeleting] = useState<Project | undefined>()
+  const [status, setStatus] = useState<ProjectStatus | 'all'>('all')
+  const visibleProjects = status === 'all' ? projects : projects.filter((project) => project.status === status)
   return (
-    <div className="animate-slide-in"><div className="mb-5 flex justify-end"><Button onClick={() => setFormOpen(true)}>+ Novo projeto</Button></div><div className="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
-      {projects.map((project) => (
+    <div className="animate-slide-in"><div className="mb-5 flex flex-wrap items-center justify-between gap-3"><div className="flex flex-wrap gap-2">{(['all', 'planning', 'active', 'paused', 'completed'] as const).map((item) => <button key={item} onClick={() => setStatus(item)} className={`rounded-lg px-3 py-2 text-xs font-bold transition ${status === item ? 'bg-indigo-600 text-white' : 'bg-white text-slate-500 dark:bg-slate-900'}`}>{item === 'all' ? 'Todos' : statusLabel[item]}</button>)}</div><Button onClick={() => setFormOpen(true)}>+ Novo projeto</Button></div><div className="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
+      {visibleProjects.map((project) => (
         <Card key={project.id} className="flex flex-col">
           <div className="mb-4 flex items-start justify-between gap-3"><div className="grid size-11 place-items-center rounded-xl bg-indigo-50 font-black text-indigo-600 dark:bg-indigo-500/10">{project.name.slice(0, 2).toUpperCase()}</div><span className="rounded-full bg-slate-100 px-2.5 py-1 text-xs font-bold text-slate-500 dark:bg-slate-800">{statusLabel[project.status]}</span></div>
           <h2 className="text-lg font-bold text-slate-950 dark:text-white">{project.name}</h2>
