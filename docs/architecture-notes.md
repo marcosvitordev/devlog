@@ -87,3 +87,8 @@ Notas sobre limites de componentes, fluxo de dados e escolhas de implementação
 
 - Limite observado: utilitÃ¡rios puros concentram cÃ¡lculos que podem ser testados.
 - RelaÃ§Ã£o com o cÃ³digo: `src/context/DevLogContext.tsx`, `src/pages/Projects.tsx` concentra a responsabilidade introduzida em `6a572d2`.
+
+## 2026-05-15 â€” filter projects by status
+
+- Limite observado: estado permanece no contexto e apresentaÃ§Ã£o fica nos componentes.
+- RelaÃ§Ã£o com o cÃ³digo: `src/pages/Projects.tsx` concentra a responsabilidade introduzida em `5bb57d3`.
