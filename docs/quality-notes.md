@@ -87,3 +87,8 @@ Revisões técnicas realizadas durante a evolução demonstrativa do projeto, co
 
 - Foco da revisÃ£o: persistÃªncia dos dados e recuperaÃ§Ã£o apÃ³s recarregar a pÃ¡gina.
 - EvidÃªncia: alteraÃ§Ã£o-base `5bb57d3` inspecionada junto dos arquivos `src/pages/Projects.tsx`.
+
+## 2026-05-16 â€” add project search
+
+- Foco da revisÃ£o: navegaÃ§Ã£o por teclado, foco visÃ­vel e semÃ¢ntica acessÃ­vel.
+- EvidÃªncia: alteraÃ§Ã£o-base `60b8e64` inspecionada junto dos arquivos `src/pages/Projects.tsx`.
