@@ -127,3 +127,8 @@ Registro dos checkpoints de implementação do DevLog. As notas explicam como ca
 
 - Checkpoint: o incremento **filter projects by status** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
 - Escopo principal revisado: `src/pages/Projects.tsx`.
+
+## 2026-05-16 â€” add project search
+
+- Checkpoint: o incremento **add project search** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
+- Escopo principal revisado: `src/pages/Projects.tsx`.
