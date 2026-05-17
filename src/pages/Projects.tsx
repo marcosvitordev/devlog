@@ -5,6 +5,7 @@ import { Button } from '../components/ui/Button'
 import { Modal } from '../components/ui/Modal'
 import { ProjectForm } from '../components/projects/ProjectForm'
 import type { Project, ProjectStatus } from '../types'
+import { ProgressBar } from '../components/ui/ProgressBar'
 
 const statusLabel = { planning: 'Planejamento', active: 'Ativo', paused: 'Pausado', completed: 'Concluído' }
 
@@ -23,6 +24,7 @@ export function Projects() {
           <div className="mb-4 flex items-start justify-between gap-3"><div className="grid size-11 place-items-center rounded-xl bg-indigo-50 font-black text-indigo-600 dark:bg-indigo-500/10">{project.name.slice(0, 2).toUpperCase()}</div><span className="rounded-full bg-slate-100 px-2.5 py-1 text-xs font-bold text-slate-500 dark:bg-slate-800">{statusLabel[project.status]}</span></div>
           <h2 className="text-lg font-bold text-slate-950 dark:text-white">{project.name}</h2>
           <p className="mt-2 flex-1 text-sm leading-6 text-slate-500">{project.description}</p>
+          <div className="mt-4"><ProgressBar value={project.progress} /></div>
           <div className="mt-5 flex flex-wrap gap-2">{project.technologies.map((technology) => <span key={technology} className="rounded-lg bg-indigo-50 px-2 py-1 text-xs text-indigo-700 dark:bg-indigo-500/10 dark:text-indigo-300">{technology}</span>)}</div><div className="mt-4 flex gap-2"><Button size="sm" variant="ghost" onClick={() => { setEditing(project); setFormOpen(true) }}>Editar</Button><Button size="sm" variant="ghost" className="text-rose-600" onClick={() => setDeleting(project)}>Excluir</Button></div>
         </Card>
       ))}</div><Modal open={formOpen} title={editing ? 'Editar projeto' : 'Novo projeto'} onClose={() => { setFormOpen(false); setEditing(undefined) }}><ProjectForm initial={editing} onCancel={() => { setFormOpen(false); setEditing(undefined) }} onSubmit={(data) => { if (editing) updateProject(editing.id, data); else addProject(data); setFormOpen(false); setEditing(undefined) }} /></Modal><Modal open={Boolean(deleting)} title="Excluir projeto" onClose={() => setDeleting(undefined)}><p className="mb-6 text-slate-500">Tem certeza de que deseja excluir <strong>{deleting?.name}</strong>? Esta ação não pode ser desfeita.</p><div className="flex justify-end gap-3"><Button variant="ghost" onClick={() => setDeleting(undefined)}>Cancelar</Button><Button variant="danger" onClick={() => { if (deleting) deleteProject(deleting.id); setDeleting(undefined) }}>Excluir</Button></div></Modal>
