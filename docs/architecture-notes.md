@@ -92,3 +92,8 @@ Notas sobre limites de componentes, fluxo de dados e escolhas de implementação
 
 - Limite observado: estado permanece no contexto e apresentaÃ§Ã£o fica nos componentes.
 - RelaÃ§Ã£o com o cÃ³digo: `src/pages/Projects.tsx` concentra a responsabilidade introduzida em `5bb57d3`.
+
+## 2026-05-17 â€” visualize project progress
+
+- Limite observado: efeitos externos ficam isolados em hooks e operaÃ§Ãµes explÃ­citas.
+- RelaÃ§Ã£o com o cÃ³digo: `src/components/ui/ProgressBar.tsx`, `src/pages/Projects.tsx` concentra a responsabilidade introduzida em `2eceeb8`.
