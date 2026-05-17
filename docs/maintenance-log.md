@@ -62,3 +62,8 @@ Pequenos acompanhamentos de manutenção, compatibilidade e operação local reg
 
 - VerificaÃ§Ã£o: artefatos gerados continuam ignorados pelo repositÃ³rio.
 - Acompanhamento: `src/context/DevLogContext.tsx`, `src/pages/Projects.tsx` permaneceu consistente apÃ³s o incremento `6f04ad3`.
+
+## 2026-05-16 â€” add project search
+
+- VerificaÃ§Ã£o: nomes, imports e estrutura de pastas permanecem previsÃ­veis.
+- Acompanhamento: `src/pages/Projects.tsx` permaneceu consistente apÃ³s o incremento `60b8e64`.
