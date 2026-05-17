@@ -42,3 +42,8 @@ Decisões de produto e arquitetura que orientaram a construção incremental do 
 
 - DecisÃ£o: manter **implement project editing** como uma etapa independente na evoluÃ§Ã£o do DevLog.
 - Motivo: facilitar testes e futuras mudanÃ§as sem regressÃµes, sem esconder o contexto da mudanÃ§a original `6f04ad3`.
+
+## 2026-05-16 â€” add project search
+
+- DecisÃ£o: manter **add project search** como uma etapa independente na evoluÃ§Ã£o do DevLog.
+- Motivo: manter o fluxo principal simples para uso cotidiano, sem esconder o contexto da mudanÃ§a original `60b8e64`.
