@@ -67,3 +67,8 @@ Pequenos acompanhamentos de manutenção, compatibilidade e operação local reg
 
 - VerificaÃ§Ã£o: nomes, imports e estrutura de pastas permanecem previsÃ­veis.
 - Acompanhamento: `src/pages/Projects.tsx` permaneceu consistente apÃ³s o incremento `60b8e64`.
+
+## 2026-05-17 â€” visualize project progress
+
+- VerificaÃ§Ã£o: o comportamento nÃ£o depende de credenciais ou serviÃ§os externos.
+- Acompanhamento: `src/components/ui/ProgressBar.tsx`, `src/pages/Projects.tsx` permaneceu consistente apÃ³s o incremento `2eceeb8`.
