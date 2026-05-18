@@ -137,3 +137,8 @@ Registro dos checkpoints de implementação do DevLog. As notas explicam como ca
 
 - Checkpoint: o incremento **visualize project progress** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
 - Escopo principal revisado: `src/components/ui/ProgressBar.tsx`, `src/pages/Projects.tsx`.
+
+## 2026-05-18 â€” sort projects by recent activity
+
+- Checkpoint: o incremento **sort projects by recent activity** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
+- Escopo principal revisado: `src/components/ui/ProgressBar.tsx`, `src/pages/Projects.tsx`.
