@@ -92,3 +92,8 @@ Revisões técnicas realizadas durante a evolução demonstrativa do projeto, co
 
 - Foco da revisÃ£o: navegaÃ§Ã£o por teclado, foco visÃ­vel e semÃ¢ntica acessÃ­vel.
 - EvidÃªncia: alteraÃ§Ã£o-base `60b8e64` inspecionada junto dos arquivos `src/pages/Projects.tsx`.
+
+## 2026-05-18 â€” sort projects by recent activity
+
+- Foco da revisÃ£o: estados vazios, limites de entrada e mensagens de feedback.
+- EvidÃªncia: alteraÃ§Ã£o-base `10ebc63` inspecionada junto dos arquivos `src/components/ui/ProgressBar.tsx`, `src/pages/Projects.tsx`.
