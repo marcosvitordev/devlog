@@ -122,3 +122,9 @@ Critérios objetivos usados para considerar cada incremento funcional, compreens
 - [x] o resultado permanece legÃ­vel nos temas claro e escuro.
 - [x] A mudanÃ§a em `src/pages/Projects.tsx` possui resultado visÃ­vel ou verificÃ¡vel.
 - [x] O checkpoint `60b8e64` pode ser rastreado pelo histÃ³rico.
+
+## 2026-05-17 â€” visualize project progress
+
+- [x] o layout nÃ£o cria rolagem horizontal em telas pequenas.
+- [x] A mudanÃ§a em `src/components/ui/ProgressBar.tsx`, `src/pages/Projects.tsx` possui resultado visÃ­vel ou verificÃ¡vel.
+- [x] O checkpoint `2eceeb8` pode ser rastreado pelo histÃ³rico.
