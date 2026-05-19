@@ -16,7 +16,9 @@ export function Projects() {
   const [deleting, setDeleting] = useState<Project | undefined>()
   const [status, setStatus] = useState<ProjectStatus | 'all'>('all')
   const [query, setQuery] = useState('')
-  const visibleProjects = projects.filter((project) => (status === 'all' || project.status === status) && `${project.name} ${project.description} ${project.technologies.join(' ')}`.toLowerCase().includes(query.toLowerCase()))
+  const visibleProjects = [...projects]
+    .filter((project) => (status === 'all' || project.status === status) && `${project.name} ${project.description} ${project.technologies.join(' ')}`.toLowerCase().includes(query.toLowerCase()))
+    .sort((first, second) => second.updatedAt.localeCompare(first.updatedAt))
   return (
     <div className="animate-slide-in"><div className="mb-5 flex flex-wrap items-center justify-between gap-3"><div className="flex flex-wrap gap-2">{(['all', 'planning', 'active', 'paused', 'completed'] as const).map((item) => <button key={item} onClick={() => setStatus(item)} className={`rounded-lg px-3 py-2 text-xs font-bold transition ${status === item ? 'bg-indigo-600 text-white' : 'bg-white text-slate-500 dark:bg-slate-900'}`}>{item === 'all' ? 'Todos' : statusLabel[item]}</button>)}</div><div className="flex gap-2"><input type="search" value={query} onChange={(event) => setQuery(event.target.value)} className="min-w-0 rounded-xl border border-slate-200 bg-white px-3 py-2 text-sm outline-none focus:border-indigo-500 dark:border-slate-700 dark:bg-slate-900" placeholder="Buscar projetos" aria-label="Buscar projetos" /><Button onClick={() => setFormOpen(true)}>+ Novo projeto</Button></div></div><div className="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
       {visibleProjects.map((project) => (
