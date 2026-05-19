@@ -97,3 +97,8 @@ Revisões técnicas realizadas durante a evolução demonstrativa do projeto, co
 
 - Foco da revisÃ£o: estados vazios, limites de entrada e mensagens de feedback.
 - EvidÃªncia: alteraÃ§Ã£o-base `10ebc63` inspecionada junto dos arquivos `src/components/ui/ProgressBar.tsx`, `src/pages/Projects.tsx`.
+
+## 2026-05-19 â€” create development journal
+
+- Foco da revisÃ£o: separaÃ§Ã£o de responsabilidades e legibilidade dos componentes.
+- EvidÃªncia: alteraÃ§Ã£o-base `5336379` inspecionada junto dos arquivos `src/App.tsx`, `src/pages/Journal.tsx`.
