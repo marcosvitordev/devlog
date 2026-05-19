@@ -97,3 +97,8 @@ Notas sobre limites de componentes, fluxo de dados e escolhas de implementação
 
 - Limite observado: efeitos externos ficam isolados em hooks e operaÃ§Ãµes explÃ­citas.
 - RelaÃ§Ã£o com o cÃ³digo: `src/components/ui/ProgressBar.tsx`, `src/pages/Projects.tsx` concentra a responsabilidade introduzida em `2eceeb8`.
+
+## 2026-05-18 â€” sort projects by recent activity
+
+- Limite observado: componentes reutilizÃ¡veis recebem dados por propriedades claras.
+- RelaÃ§Ã£o com o cÃ³digo: `src/components/ui/ProgressBar.tsx`, `src/pages/Projects.tsx` concentra a responsabilidade introduzida em `10ebc63`.
