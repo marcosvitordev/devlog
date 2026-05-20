@@ -128,3 +128,9 @@ Critérios objetivos usados para considerar cada incremento funcional, compreens
 - [x] o layout nÃ£o cria rolagem horizontal em telas pequenas.
 - [x] A mudanÃ§a em `src/components/ui/ProgressBar.tsx`, `src/pages/Projects.tsx` possui resultado visÃ­vel ou verificÃ¡vel.
 - [x] O checkpoint `2eceeb8` pode ser rastreado pelo histÃ³rico.
+
+## 2026-05-19 â€” create development journal
+
+- [x] os dados continuam disponÃ­veis apÃ³s atualizar o navegador.
+- [x] A mudanÃ§a em `src/App.tsx`, `src/pages/Journal.tsx` possui resultado visÃ­vel ou verificÃ¡vel.
+- [x] O checkpoint `5336379` pode ser rastreado pelo histÃ³rico.
