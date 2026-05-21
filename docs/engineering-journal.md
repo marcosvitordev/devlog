@@ -147,3 +147,8 @@ Registro dos checkpoints de implementação do DevLog. As notas explicam como ca
 
 - Checkpoint: o incremento **create development journal** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
 - Escopo principal revisado: `src/App.tsx`, `src/pages/Journal.tsx`.
+
+## 2026-05-21 â€” add development activity form
+
+- Checkpoint: o incremento **add development activity form** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
+- Escopo principal revisado: `src/components/journal/EntryForm.tsx`.
