@@ -134,3 +134,9 @@ Critérios objetivos usados para considerar cada incremento funcional, compreens
 - [x] os dados continuam disponÃ­veis apÃ³s atualizar o navegador.
 - [x] A mudanÃ§a em `src/App.tsx`, `src/pages/Journal.tsx` possui resultado visÃ­vel ou verificÃ¡vel.
 - [x] O checkpoint `5336379` pode ser rastreado pelo histÃ³rico.
+
+## 2026-05-21 â€” add development activity form
+
+- [x] a aÃ§Ã£o principal pode ser concluÃ­da sem instruÃ§Ãµes externas.
+- [x] A mudanÃ§a em `src/components/journal/EntryForm.tsx` possui resultado visÃ­vel ou verificÃ¡vel.
+- [x] O checkpoint `aab390d` pode ser rastreado pelo histÃ³rico.
