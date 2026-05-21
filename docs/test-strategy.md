@@ -98,3 +98,9 @@ Casos de teste e verificações manuais associados aos incrementos do DevLog. Ca
 - CenÃ¡rio: recarregar a aplicaÃ§Ã£o e conferir a persistÃªncia do estado.
 - Escopo exercitado: `src/components/ui/ProgressBar.tsx`, `src/pages/Projects.tsx`, partindo do incremento `2eceeb8`.
 - Resultado esperado: a funcionalidade responde de forma determinÃ­stica e sem perda de dados.
+
+## 2026-05-21 â€” add development activity form
+
+- CenÃ¡rio: confirmar o caminho feliz e o feedback exibido ao usuÃ¡rio.
+- Escopo exercitado: `src/components/journal/EntryForm.tsx`, partindo do incremento `aab390d`.
+- Resultado esperado: a funcionalidade responde de forma determinÃ­stica e sem perda de dados.
