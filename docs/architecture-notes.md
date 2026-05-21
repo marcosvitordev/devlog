@@ -102,3 +102,8 @@ Notas sobre limites de componentes, fluxo de dados e escolhas de implementação
 
 - Limite observado: componentes reutilizÃ¡veis recebem dados por propriedades claras.
 - RelaÃ§Ã£o com o cÃ³digo: `src/components/ui/ProgressBar.tsx`, `src/pages/Projects.tsx` concentra a responsabilidade introduzida em `10ebc63`.
+
+## 2026-05-21 â€” add development activity form
+
+- Limite observado: estado permanece no contexto e apresentaÃ§Ã£o fica nos componentes.
+- RelaÃ§Ã£o com o cÃ³digo: `src/components/journal/EntryForm.tsx` concentra a responsabilidade introduzida em `aab390d`.
