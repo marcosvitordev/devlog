@@ -102,3 +102,8 @@ Revisões técnicas realizadas durante a evolução demonstrativa do projeto, co
 
 - Foco da revisÃ£o: separaÃ§Ã£o de responsabilidades e legibilidade dos componentes.
 - EvidÃªncia: alteraÃ§Ã£o-base `5336379` inspecionada junto dos arquivos `src/App.tsx`, `src/pages/Journal.tsx`.
+
+## 2026-05-23 â€” persist journal activities
+
+- Foco da revisÃ£o: persistÃªncia dos dados e recuperaÃ§Ã£o apÃ³s recarregar a pÃ¡gina.
+- EvidÃªncia: alteraÃ§Ã£o-base `0688b13` inspecionada junto dos arquivos `src/context/DevLogContext.tsx`, `src/pages/Journal.tsx`.
