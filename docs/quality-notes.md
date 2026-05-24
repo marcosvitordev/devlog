@@ -107,3 +107,8 @@ Revisões técnicas realizadas durante a evolução demonstrativa do projeto, co
 
 - Foco da revisÃ£o: persistÃªncia dos dados e recuperaÃ§Ã£o apÃ³s recarregar a pÃ¡gina.
 - EvidÃªncia: alteraÃ§Ã£o-base `0688b13` inspecionada junto dos arquivos `src/context/DevLogContext.tsx`, `src/pages/Journal.tsx`.
+
+## 2026-05-24 â€” add chronological activity timeline
+
+- Foco da revisÃ£o: navegaÃ§Ã£o por teclado, foco visÃ­vel e semÃ¢ntica acessÃ­vel.
+- EvidÃªncia: alteraÃ§Ã£o-base `2472d47` inspecionada junto dos arquivos `src/components/journal/Timeline.tsx`, `src/pages/Journal.tsx`.
