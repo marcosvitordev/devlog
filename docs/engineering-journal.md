@@ -157,3 +157,8 @@ Registro dos checkpoints de implementação do DevLog. As notas explicam como ca
 
 - Checkpoint: o incremento **persist journal activities** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
 - Escopo principal revisado: `src/context/DevLogContext.tsx`, `src/pages/Journal.tsx`.
+
+## 2026-05-24 â€” add chronological activity timeline
+
+- Checkpoint: o incremento **add chronological activity timeline** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
+- Escopo principal revisado: `src/components/journal/Timeline.tsx`, `src/pages/Journal.tsx`.
