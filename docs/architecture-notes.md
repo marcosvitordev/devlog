@@ -107,3 +107,8 @@ Notas sobre limites de componentes, fluxo de dados e escolhas de implementação
 
 - Limite observado: estado permanece no contexto e apresentaÃ§Ã£o fica nos componentes.
 - RelaÃ§Ã£o com o cÃ³digo: `src/components/journal/EntryForm.tsx` concentra a responsabilidade introduzida em `aab390d`.
+
+## 2026-05-23 â€” persist journal activities
+
+- Limite observado: tipos de domÃ­nio sÃ£o reutilizados sem duplicar contratos.
+- RelaÃ§Ã£o com o cÃ³digo: `src/context/DevLogContext.tsx`, `src/pages/Journal.tsx` concentra a responsabilidade introduzida em `0688b13`.
