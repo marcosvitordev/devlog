@@ -104,3 +104,9 @@ Casos de teste e verificações manuais associados aos incrementos do DevLog. Ca
 - CenÃ¡rio: confirmar o caminho feliz e o feedback exibido ao usuÃ¡rio.
 - Escopo exercitado: `src/components/journal/EntryForm.tsx`, partindo do incremento `aab390d`.
 - Resultado esperado: a funcionalidade responde de forma determinÃ­stica e sem perda de dados.
+
+## 2026-05-23 â€” persist journal activities
+
+- CenÃ¡rio: exercitar entradas vazias, limites e valores inesperados.
+- Escopo exercitado: `src/context/DevLogContext.tsx`, `src/pages/Journal.tsx`, partindo do incremento `0688b13`.
+- Resultado esperado: a funcionalidade responde de forma determinÃ­stica e sem perda de dados.
