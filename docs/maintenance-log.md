@@ -77,3 +77,8 @@ Pequenos acompanhamentos de manutenção, compatibilidade e operação local reg
 
 - VerificaÃ§Ã£o: dependÃªncias e scripts continuam coerentes com o build de produÃ§Ã£o.
 - Acompanhamento: `src/components/journal/EntryForm.tsx` permaneceu consistente apÃ³s o incremento `aab390d`.
+
+## 2026-05-23 â€” persist journal activities
+
+- VerificaÃ§Ã£o: nomes, imports e estrutura de pastas permanecem previsÃ­veis.
+- Acompanhamento: `src/context/DevLogContext.tsx`, `src/pages/Journal.tsx` permaneceu consistente apÃ³s o incremento `0688b13`.
