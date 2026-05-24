@@ -140,3 +140,9 @@ Critérios objetivos usados para considerar cada incremento funcional, compreens
 - [x] a aÃ§Ã£o principal pode ser concluÃ­da sem instruÃ§Ãµes externas.
 - [x] A mudanÃ§a em `src/components/journal/EntryForm.tsx` possui resultado visÃ­vel ou verificÃ¡vel.
 - [x] O checkpoint `aab390d` pode ser rastreado pelo histÃ³rico.
+
+## 2026-05-23 â€” persist journal activities
+
+- [x] o resultado permanece legÃ­vel nos temas claro e escuro.
+- [x] A mudanÃ§a em `src/context/DevLogContext.tsx`, `src/pages/Journal.tsx` possui resultado visÃ­vel ou verificÃ¡vel.
+- [x] O checkpoint `0688b13` pode ser rastreado pelo histÃ³rico.
