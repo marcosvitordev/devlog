@@ -162,3 +162,8 @@ Registro dos checkpoints de implementação do DevLog. As notas explicam como ca
 
 - Checkpoint: o incremento **add chronological activity timeline** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
 - Escopo principal revisado: `src/components/journal/Timeline.tsx`, `src/pages/Journal.tsx`.
+
+## 2026-05-25 â€” filter activities by type and date
+
+- Checkpoint: o incremento **filter activities by type and date** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
+- Escopo principal revisado: `src/pages/Journal.tsx`.
