@@ -112,3 +112,8 @@ Notas sobre limites de componentes, fluxo de dados e escolhas de implementação
 
 - Limite observado: tipos de domÃ­nio sÃ£o reutilizados sem duplicar contratos.
 - RelaÃ§Ã£o com o cÃ³digo: `src/context/DevLogContext.tsx`, `src/pages/Journal.tsx` concentra a responsabilidade introduzida em `0688b13`.
+
+## 2026-05-25 â€” filter activities by type and date
+
+- Limite observado: componentes reutilizÃ¡veis recebem dados por propriedades claras.
+- RelaÃ§Ã£o com o cÃ³digo: `src/pages/Journal.tsx` concentra a responsabilidade introduzida em `ea0f195`.
