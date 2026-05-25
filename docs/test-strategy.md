@@ -110,3 +110,9 @@ Casos de teste e verificações manuais associados aos incrementos do DevLog. Ca
 - CenÃ¡rio: exercitar entradas vazias, limites e valores inesperados.
 - Escopo exercitado: `src/context/DevLogContext.tsx`, `src/pages/Journal.tsx`, partindo do incremento `0688b13`.
 - Resultado esperado: a funcionalidade responde de forma determinÃ­stica e sem perda de dados.
+
+## 2026-05-25 â€” filter activities by type and date
+
+- CenÃ¡rio: repetir a interaÃ§Ã£o com teclado e em viewport reduzida.
+- Escopo exercitado: `src/pages/Journal.tsx`, partindo do incremento `ea0f195`.
+- Resultado esperado: a funcionalidade responde de forma determinÃ­stica e sem perda de dados.
