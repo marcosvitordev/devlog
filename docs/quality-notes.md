@@ -112,3 +112,8 @@ Revisões técnicas realizadas durante a evolução demonstrativa do projeto, co
 
 - Foco da revisÃ£o: navegaÃ§Ã£o por teclado, foco visÃ­vel e semÃ¢ntica acessÃ­vel.
 - EvidÃªncia: alteraÃ§Ã£o-base `2472d47` inspecionada junto dos arquivos `src/components/journal/Timeline.tsx`, `src/pages/Journal.tsx`.
+
+## 2026-05-26 â€” create technologies catalog
+
+- Foco da revisÃ£o: estados vazios, limites de entrada e mensagens de feedback.
+- EvidÃªncia: alteraÃ§Ã£o-base `2429269` inspecionada junto dos arquivos `src/App.tsx`, `src/pages/Technologies.tsx`.
