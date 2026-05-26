@@ -167,3 +167,8 @@ Registro dos checkpoints de implementação do DevLog. As notas explicam como ca
 
 - Checkpoint: o incremento **filter activities by type and date** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
 - Escopo principal revisado: `src/pages/Journal.tsx`.
+
+## 2026-05-26 â€” create technologies catalog
+
+- Checkpoint: o incremento **create technologies catalog** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
+- Escopo principal revisado: `src/App.tsx`, `src/pages/Technologies.tsx`.
