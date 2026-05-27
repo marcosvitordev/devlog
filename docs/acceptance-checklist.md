@@ -152,3 +152,9 @@ Critérios objetivos usados para considerar cada incremento funcional, compreens
 - [x] mensagens e estados vazios explicam o prÃ³ximo passo.
 - [x] A mudanÃ§a em `src/pages/Journal.tsx` possui resultado visÃ­vel ou verificÃ¡vel.
 - [x] O checkpoint `ea0f195` pode ser rastreado pelo histÃ³rico.
+
+## 2026-05-26 â€” create technologies catalog
+
+- [x] os dados continuam disponÃ­veis apÃ³s atualizar o navegador.
+- [x] A mudanÃ§a em `src/App.tsx`, `src/pages/Technologies.tsx` possui resultado visÃ­vel ou verificÃ¡vel.
+- [x] O checkpoint `2429269` pode ser rastreado pelo histÃ³rico.
