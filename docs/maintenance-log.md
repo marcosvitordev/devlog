@@ -82,3 +82,8 @@ Pequenos acompanhamentos de manutenção, compatibilidade e operação local reg
 
 - VerificaÃ§Ã£o: nomes, imports e estrutura de pastas permanecem previsÃ­veis.
 - Acompanhamento: `src/context/DevLogContext.tsx`, `src/pages/Journal.tsx` permaneceu consistente apÃ³s o incremento `0688b13`.
+
+## 2026-05-26 â€” create technologies catalog
+
+- VerificaÃ§Ã£o: a documentaÃ§Ã£o acompanha o comportamento entregue.
+- Acompanhamento: `src/App.tsx`, `src/pages/Technologies.tsx` permaneceu consistente apÃ³s o incremento `2429269`.
