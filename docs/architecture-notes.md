@@ -122,3 +122,8 @@ Notas sobre limites de componentes, fluxo de dados e escolhas de implementação
 
 - Limite observado: utilitÃ¡rios puros concentram cÃ¡lculos que podem ser testados.
 - RelaÃ§Ã£o com o cÃ³digo: `src/App.tsx`, `src/pages/Technologies.tsx` concentra a responsabilidade introduzida em `2429269`.
+
+## 2026-05-28 â€” persist technology management
+
+- Limite observado: tipos de domÃ­nio sÃ£o reutilizados sem duplicar contratos.
+- RelaÃ§Ã£o com o cÃ³digo: `src/context/DevLogContext.tsx`, `src/pages/Technologies.tsx` concentra a responsabilidade introduzida em `5d29775`.
