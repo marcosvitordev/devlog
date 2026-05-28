@@ -87,3 +87,8 @@ Pequenos acompanhamentos de manutenção, compatibilidade e operação local reg
 
 - VerificaÃ§Ã£o: a documentaÃ§Ã£o acompanha o comportamento entregue.
 - Acompanhamento: `src/App.tsx`, `src/pages/Technologies.tsx` permaneceu consistente apÃ³s o incremento `2429269`.
+
+## 2026-05-27 â€” add technology form
+
+- VerificaÃ§Ã£o: dependÃªncias e scripts continuam coerentes com o build de produÃ§Ã£o.
+- Acompanhamento: `src/components/technologies/TechnologyForm.tsx` permaneceu consistente apÃ³s o incremento `4d6a5db`.
