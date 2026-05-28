@@ -158,3 +158,9 @@ Critérios objetivos usados para considerar cada incremento funcional, compreens
 - [x] os dados continuam disponÃ­veis apÃ³s atualizar o navegador.
 - [x] A mudanÃ§a em `src/App.tsx`, `src/pages/Technologies.tsx` possui resultado visÃ­vel ou verificÃ¡vel.
 - [x] O checkpoint `2429269` pode ser rastreado pelo histÃ³rico.
+
+## 2026-05-27 â€” add technology form
+
+- [x] a aÃ§Ã£o principal pode ser concluÃ­da sem instruÃ§Ãµes externas.
+- [x] A mudanÃ§a em `src/components/technologies/TechnologyForm.tsx` possui resultado visÃ­vel ou verificÃ¡vel.
+- [x] O checkpoint `4d6a5db` pode ser rastreado pelo histÃ³rico.
