@@ -116,3 +116,9 @@ Casos de teste e verificações manuais associados aos incrementos do DevLog. Ca
 - CenÃ¡rio: repetir a interaÃ§Ã£o com teclado e em viewport reduzida.
 - Escopo exercitado: `src/pages/Journal.tsx`, partindo do incremento `ea0f195`.
 - Resultado esperado: a funcionalidade responde de forma determinÃ­stica e sem perda de dados.
+
+## 2026-05-27 â€” add technology form
+
+- CenÃ¡rio: confirmar o caminho feliz e o feedback exibido ao usuÃ¡rio.
+- Escopo exercitado: `src/components/technologies/TechnologyForm.tsx`, partindo do incremento `4d6a5db`.
+- Resultado esperado: a funcionalidade responde de forma determinÃ­stica e sem perda de dados.
