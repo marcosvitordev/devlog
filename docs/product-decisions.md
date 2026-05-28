@@ -57,3 +57,8 @@ Decisões de produto e arquitetura que orientaram a construção incremental do 
 
 - DecisÃ£o: manter **add chronological activity timeline** como uma etapa independente na evoluÃ§Ã£o do DevLog.
 - Motivo: preservar uma experiÃªncia consistente entre pÃ¡ginas, sem esconder o contexto da mudanÃ§a original `2472d47`.
+
+## 2026-05-27 â€” add technology form
+
+- DecisÃ£o: manter **add technology form** como uma etapa independente na evoluÃ§Ã£o do DevLog.
+- Motivo: reduzir acoplamento e permitir evoluÃ§Ã£o incremental, sem esconder o contexto da mudanÃ§a original `4d6a5db`.
