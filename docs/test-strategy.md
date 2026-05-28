@@ -122,3 +122,9 @@ Casos de teste e verificações manuais associados aos incrementos do DevLog. Ca
 - CenÃ¡rio: confirmar o caminho feliz e o feedback exibido ao usuÃ¡rio.
 - Escopo exercitado: `src/components/technologies/TechnologyForm.tsx`, partindo do incremento `4d6a5db`.
 - Resultado esperado: a funcionalidade responde de forma determinÃ­stica e sem perda de dados.
+
+## 2026-05-28 â€” persist technology management
+
+- CenÃ¡rio: exercitar entradas vazias, limites e valores inesperados.
+- Escopo exercitado: `src/context/DevLogContext.tsx`, `src/pages/Technologies.tsx`, partindo do incremento `5d29775`.
+- Resultado esperado: a funcionalidade responde de forma determinÃ­stica e sem perda de dados.
