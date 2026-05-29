@@ -164,3 +164,9 @@ Critérios objetivos usados para considerar cada incremento funcional, compreens
 - [x] a aÃ§Ã£o principal pode ser concluÃ­da sem instruÃ§Ãµes externas.
 - [x] A mudanÃ§a em `src/components/technologies/TechnologyForm.tsx` possui resultado visÃ­vel ou verificÃ¡vel.
 - [x] O checkpoint `4d6a5db` pode ser rastreado pelo histÃ³rico.
+
+## 2026-05-29 â€” add technology search and sorting
+
+- [x] o layout nÃ£o cria rolagem horizontal em telas pequenas.
+- [x] A mudanÃ§a em `src/pages/Technologies.tsx` possui resultado visÃ­vel ou verificÃ¡vel.
+- [x] O checkpoint `774b176` pode ser rastreado pelo histÃ³rico.
