@@ -122,3 +122,8 @@ Revisões técnicas realizadas durante a evolução demonstrativa do projeto, co
 
 - Foco da revisÃ£o: separaÃ§Ã£o de responsabilidades e legibilidade dos componentes.
 - EvidÃªncia: alteraÃ§Ã£o-base `4d6a5db` inspecionada junto dos arquivos `src/components/technologies/TechnologyForm.tsx`.
+
+## 2026-05-29 â€” add technology search and sorting
+
+- Foco da revisÃ£o: persistÃªncia dos dados e recuperaÃ§Ã£o apÃ³s recarregar a pÃ¡gina.
+- EvidÃªncia: alteraÃ§Ã£o-base `774b176` inspecionada junto dos arquivos `src/pages/Technologies.tsx`.
