@@ -127,3 +127,8 @@ Notas sobre limites de componentes, fluxo de dados e escolhas de implementação
 
 - Limite observado: tipos de domÃ­nio sÃ£o reutilizados sem duplicar contratos.
 - RelaÃ§Ã£o com o cÃ³digo: `src/context/DevLogContext.tsx`, `src/pages/Technologies.tsx` concentra a responsabilidade introduzida em `5d29775`.
+
+## 2026-05-29 â€” add technology search and sorting
+
+- Limite observado: efeitos externos ficam isolados em hooks e operaÃ§Ãµes explÃ­citas.
+- RelaÃ§Ã£o com o cÃ³digo: `src/pages/Technologies.tsx` concentra a responsabilidade introduzida em `774b176`.
