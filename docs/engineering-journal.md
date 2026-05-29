@@ -182,3 +182,8 @@ Registro dos checkpoints de implementação do DevLog. As notas explicam como ca
 
 - Checkpoint: o incremento **persist technology management** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
 - Escopo principal revisado: `src/context/DevLogContext.tsx`, `src/pages/Technologies.tsx`.
+
+## 2026-05-29 â€” add technology search and sorting
+
+- Checkpoint: o incremento **add technology search and sorting** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
+- Escopo principal revisado: `src/pages/Technologies.tsx`.
