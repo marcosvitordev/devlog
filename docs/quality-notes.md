@@ -127,3 +127,8 @@ Revisões técnicas realizadas durante a evolução demonstrativa do projeto, co
 
 - Foco da revisÃ£o: persistÃªncia dos dados e recuperaÃ§Ã£o apÃ³s recarregar a pÃ¡gina.
 - EvidÃªncia: alteraÃ§Ã£o-base `774b176` inspecionada junto dos arquivos `src/pages/Technologies.tsx`.
+
+## 2026-05-30 â€” add category badges
+
+- Foco da revisÃ£o: navegaÃ§Ã£o por teclado, foco visÃ­vel e semÃ¢ntica acessÃ­vel.
+- EvidÃªncia: alteraÃ§Ã£o-base `bb84bf5` inspecionada junto dos arquivos `src/components/ui/Badge.tsx`, `src/pages/Technologies.tsx`.
