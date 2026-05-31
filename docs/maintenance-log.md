@@ -92,3 +92,8 @@ Pequenos acompanhamentos de manutenção, compatibilidade e operação local reg
 
 - VerificaÃ§Ã£o: dependÃªncias e scripts continuam coerentes com o build de produÃ§Ã£o.
 - Acompanhamento: `src/components/technologies/TechnologyForm.tsx` permaneceu consistente apÃ³s o incremento `4d6a5db`.
+
+## 2026-05-30 â€” add category badges
+
+- VerificaÃ§Ã£o: artefatos gerados continuam ignorados pelo repositÃ³rio.
+- Acompanhamento: `src/components/ui/Badge.tsx`, `src/pages/Technologies.tsx` permaneceu consistente apÃ³s o incremento `bb84bf5`.
