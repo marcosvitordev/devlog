@@ -62,3 +62,8 @@ Decisões de produto e arquitetura que orientaram a construção incremental do 
 
 - DecisÃ£o: manter **add technology form** como uma etapa independente na evoluÃ§Ã£o do DevLog.
 - Motivo: reduzir acoplamento e permitir evoluÃ§Ã£o incremental, sem esconder o contexto da mudanÃ§a original `4d6a5db`.
+
+## 2026-05-30 â€” add category badges
+
+- DecisÃ£o: manter **add category badges** como uma etapa independente na evoluÃ§Ã£o do DevLog.
+- Motivo: facilitar testes e futuras mudanÃ§as sem regressÃµes, sem esconder o contexto da mudanÃ§a original `bb84bf5`.
