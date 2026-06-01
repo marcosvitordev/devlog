@@ -128,3 +128,9 @@ Casos de teste e verificações manuais associados aos incrementos do DevLog. Ca
 - CenÃ¡rio: exercitar entradas vazias, limites e valores inesperados.
 - Escopo exercitado: `src/context/DevLogContext.tsx`, `src/pages/Technologies.tsx`, partindo do incremento `5d29775`.
 - Resultado esperado: a funcionalidade responde de forma determinÃ­stica e sem perda de dados.
+
+## 2026-05-31 â€” add empty states
+
+- CenÃ¡rio: verificar que filtros e ordenaÃ§Ã£o preservam os dados originais.
+- Escopo exercitado: `src/components/ui/EmptyState.tsx`, `src/pages/Journal.tsx`, partindo do incremento `2f944d1`.
+- Resultado esperado: a funcionalidade responde de forma determinÃ­stica e sem perda de dados.
