@@ -197,3 +197,8 @@ Registro dos checkpoints de implementação do DevLog. As notas explicam como ca
 
 - Checkpoint: o incremento **add empty states** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
 - Escopo principal revisado: `src/components/ui/EmptyState.tsx`, `src/pages/Journal.tsx`.
+
+## 2026-06-01 â€” correct statistics placeholder rendering
+
+- Checkpoint: o incremento **correct statistics placeholder rendering** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
+- Escopo principal revisado: `src/App.tsx`.
