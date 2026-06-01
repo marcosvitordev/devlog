@@ -12,7 +12,7 @@ export default function App() {
     <AppShell page={page} onNavigate={setPage}>
       {page === 'dashboard' ? <Dashboard /> : page === 'projects' ? <Projects /> : page === 'journal' ? <Journal /> : page === 'technologies' ? <Technologies /> : <div className="py-16 text-center">
         <p className="mb-2 text-sm font-bold uppercase tracking-[0.2em] text-indigo-600">Developer Activity Journal</p>
-        <h2 className="text-4xl font-black text-slate-950 dark:text-white">{page === 'dashboard' ? 'Bem-vindo ao DevLog' : 'Em construção'}</h2>
+        <h2 className="text-4xl font-black text-slate-950 dark:text-white">Estatísticas em construção</h2>
         <p className="mx-auto mt-4 max-w-xl text-slate-500">Registre o que você constrói, aprende e explora em um só lugar.</p>
       </div>}
     </AppShell>
