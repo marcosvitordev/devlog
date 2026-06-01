@@ -132,3 +132,8 @@ Notas sobre limites de componentes, fluxo de dados e escolhas de implementação
 
 - Limite observado: efeitos externos ficam isolados em hooks e operaÃ§Ãµes explÃ­citas.
 - RelaÃ§Ã£o com o cÃ³digo: `src/pages/Technologies.tsx` concentra a responsabilidade introduzida em `774b176`.
+
+## 2026-05-31 â€” add empty states
+
+- Limite observado: utilitÃ¡rios puros concentram cÃ¡lculos que podem ser testados.
+- RelaÃ§Ã£o com o cÃ³digo: `src/components/ui/EmptyState.tsx`, `src/pages/Journal.tsx` concentra a responsabilidade introduzida em `2f944d1`.
