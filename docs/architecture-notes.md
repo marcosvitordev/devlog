@@ -137,3 +137,8 @@ Notas sobre limites de componentes, fluxo de dados e escolhas de implementação
 
 - Limite observado: utilitÃ¡rios puros concentram cÃ¡lculos que podem ser testados.
 - RelaÃ§Ã£o com o cÃ³digo: `src/components/ui/EmptyState.tsx`, `src/pages/Journal.tsx` concentra a responsabilidade introduzida em `2f944d1`.
+
+## 2026-06-01 â€” correct statistics placeholder rendering
+
+- Limite observado: estado permanece no contexto e apresentaÃ§Ã£o fica nos componentes.
+- RelaÃ§Ã£o com o cÃ³digo: `src/App.tsx` concentra a responsabilidade introduzida em `a519b27`.
