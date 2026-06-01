@@ -132,3 +132,8 @@ Revisões técnicas realizadas durante a evolução demonstrativa do projeto, co
 
 - Foco da revisÃ£o: navegaÃ§Ã£o por teclado, foco visÃ­vel e semÃ¢ntica acessÃ­vel.
 - EvidÃªncia: alteraÃ§Ã£o-base `bb84bf5` inspecionada junto dos arquivos `src/components/ui/Badge.tsx`, `src/pages/Technologies.tsx`.
+
+## 2026-06-01 â€” correct statistics placeholder rendering
+
+- Foco da revisÃ£o: estados vazios, limites de entrada e mensagens de feedback.
+- EvidÃªncia: alteraÃ§Ã£o-base `a519b27` inspecionada junto dos arquivos `src/App.tsx`.
