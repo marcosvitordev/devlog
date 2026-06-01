@@ -97,3 +97,8 @@ Pequenos acompanhamentos de manutenção, compatibilidade e operação local reg
 
 - VerificaÃ§Ã£o: artefatos gerados continuam ignorados pelo repositÃ³rio.
 - Acompanhamento: `src/components/ui/Badge.tsx`, `src/pages/Technologies.tsx` permaneceu consistente apÃ³s o incremento `bb84bf5`.
+
+## 2026-05-31 â€” add empty states
+
+- VerificaÃ§Ã£o: a documentaÃ§Ã£o acompanha o comportamento entregue.
+- Acompanhamento: `src/components/ui/EmptyState.tsx`, `src/pages/Journal.tsx` permaneceu consistente apÃ³s o incremento `2f944d1`.
