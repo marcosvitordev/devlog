@@ -137,3 +137,8 @@ Revisões técnicas realizadas durante a evolução demonstrativa do projeto, co
 
 - Foco da revisÃ£o: estados vazios, limites de entrada e mensagens de feedback.
 - EvidÃªncia: alteraÃ§Ã£o-base `a519b27` inspecionada junto dos arquivos `src/App.tsx`.
+
+## 2026-06-02 â€” add toast notifications
+
+- Foco da revisÃ£o: separaÃ§Ã£o de responsabilidades e legibilidade dos componentes.
+- EvidÃªncia: alteraÃ§Ã£o-base `332b5e1` inspecionada junto dos arquivos `src/components/ui/Toast.tsx`, `src/context/DevLogContext.tsx`.
