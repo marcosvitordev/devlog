@@ -202,3 +202,8 @@ Registro dos checkpoints de implementação do DevLog. As notas explicam como ca
 
 - Checkpoint: o incremento **correct statistics placeholder rendering** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
 - Escopo principal revisado: `src/App.tsx`.
+
+## 2026-06-02 â€” add toast notifications
+
+- Checkpoint: o incremento **add toast notifications** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
+- Escopo principal revisado: `src/components/ui/Toast.tsx`, `src/context/DevLogContext.tsx`.
