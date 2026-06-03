@@ -67,3 +67,8 @@ Decisões de produto e arquitetura que orientaram a construção incremental do 
 
 - DecisÃ£o: manter **add category badges** como uma etapa independente na evoluÃ§Ã£o do DevLog.
 - Motivo: facilitar testes e futuras mudanÃ§as sem regressÃµes, sem esconder o contexto da mudanÃ§a original `bb84bf5`.
+
+## 2026-06-02 â€” add toast notifications
+
+- DecisÃ£o: manter **add toast notifications** como uma etapa independente na evoluÃ§Ã£o do DevLog.
+- Motivo: manter o fluxo principal simples para uso cotidiano, sem esconder o contexto da mudanÃ§a original `332b5e1`.
