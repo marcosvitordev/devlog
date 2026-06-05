@@ -207,3 +207,8 @@ Registro dos checkpoints de implementação do DevLog. As notas explicam como ca
 
 - Checkpoint: o incremento **add toast notifications** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
 - Escopo principal revisado: `src/components/ui/Toast.tsx`, `src/context/DevLogContext.tsx`.
+
+## 2026-06-05 â€” improve form validation
+
+- Checkpoint: o incremento **improve form validation** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
+- Escopo principal revisado: `src/context/DevLogContext.tsx`, `src/utils/validation.ts`.
