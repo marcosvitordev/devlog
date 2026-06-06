@@ -188,3 +188,9 @@ Critérios objetivos usados para considerar cada incremento funcional, compreens
 - [x] o resultado permanece legÃ­vel nos temas claro e escuro.
 - [x] A mudanÃ§a em `src/components/ui/Toast.tsx`, `src/context/DevLogContext.tsx` possui resultado visÃ­vel ou verificÃ¡vel.
 - [x] O checkpoint `332b5e1` pode ser rastreado pelo histÃ³rico.
+
+## 2026-06-05 â€” improve form validation
+
+- [x] o layout nÃ£o cria rolagem horizontal em telas pequenas.
+- [x] A mudanÃ§a em `src/context/DevLogContext.tsx`, `src/utils/validation.ts` possui resultado visÃ­vel ou verificÃ¡vel.
+- [x] O checkpoint `69f1183` pode ser rastreado pelo histÃ³rico.
