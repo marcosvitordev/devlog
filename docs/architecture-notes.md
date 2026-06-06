@@ -142,3 +142,8 @@ Notas sobre limites de componentes, fluxo de dados e escolhas de implementação
 
 - Limite observado: estado permanece no contexto e apresentaÃ§Ã£o fica nos componentes.
 - RelaÃ§Ã£o com o cÃ³digo: `src/App.tsx` concentra a responsabilidade introduzida em `a519b27`.
+
+## 2026-06-05 â€” improve form validation
+
+- Limite observado: efeitos externos ficam isolados em hooks e operaÃ§Ãµes explÃ­citas.
+- RelaÃ§Ã£o com o cÃ³digo: `src/context/DevLogContext.tsx`, `src/utils/validation.ts` concentra a responsabilidade introduzida em `69f1183`.
