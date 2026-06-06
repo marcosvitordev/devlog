@@ -102,3 +102,8 @@ Pequenos acompanhamentos de manutenção, compatibilidade e operação local reg
 
 - VerificaÃ§Ã£o: a documentaÃ§Ã£o acompanha o comportamento entregue.
 - Acompanhamento: `src/components/ui/EmptyState.tsx`, `src/pages/Journal.tsx` permaneceu consistente apÃ³s o incremento `2f944d1`.
+
+## 2026-06-05 â€” improve form validation
+
+- VerificaÃ§Ã£o: o comportamento nÃ£o depende de credenciais ou serviÃ§os externos.
+- Acompanhamento: `src/context/DevLogContext.tsx`, `src/utils/validation.ts` permaneceu consistente apÃ³s o incremento `69f1183`.
