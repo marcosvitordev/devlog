@@ -140,3 +140,9 @@ Casos de teste e verificações manuais associados aos incrementos do DevLog. Ca
 - CenÃ¡rio: verificar que filtros e ordenaÃ§Ã£o preservam os dados originais.
 - Escopo exercitado: `src/components/ui/EmptyState.tsx`, `src/pages/Journal.tsx`, partindo do incremento `2f944d1`.
 - Resultado esperado: a funcionalidade responde de forma determinÃ­stica e sem perda de dados.
+
+## 2026-06-05 â€” improve form validation
+
+- CenÃ¡rio: recarregar a aplicaÃ§Ã£o e conferir a persistÃªncia do estado.
+- Escopo exercitado: `src/context/DevLogContext.tsx`, `src/utils/validation.ts`, partindo do incremento `69f1183`.
+- Resultado esperado: a funcionalidade responde de forma determinÃ­stica e sem perda de dados.
