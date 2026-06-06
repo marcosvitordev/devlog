@@ -7,6 +7,7 @@ import { todayISO } from '../utils/date'
 import type { EntryInput } from '../components/journal/EntryForm'
 import type { TechnologyInput } from '../components/technologies/TechnologyForm'
 import { ToastViewport } from '../components/ui/Toast'
+import { validateProject } from '../utils/validation'
 
 interface DevLogValue {
   projects: Project[]
@@ -34,6 +35,8 @@ export function DevLogProvider({ children }: { children: ReactNode }) {
     window.setTimeout(() => setToasts((current) => current.filter((toast) => toast.id !== id)), 3200)
   }
   const addProject = (data: ProjectInput) => {
+    const error = validateProject(data)
+    if (error) { notify(error, 'error'); return }
     const date = todayISO()
     setProjects((current) => [{ ...data, id: crypto.randomUUID(), createdAt: date, updatedAt: date }, ...current])
     notify('Projeto criado com sucesso.')
