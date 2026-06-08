@@ -212,3 +212,8 @@ Registro dos checkpoints de implementação do DevLog. As notas explicam como ca
 
 - Checkpoint: o incremento **improve form validation** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
 - Escopo principal revisado: `src/context/DevLogContext.tsx`, `src/utils/validation.ts`.
+
+## 2026-06-08 â€” add reusable accessible form field
+
+- Checkpoint: o incremento **add reusable accessible form field** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
+- Escopo principal revisado: `src/components/ui/Field.tsx`.
