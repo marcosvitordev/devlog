@@ -142,3 +142,8 @@ Revisões técnicas realizadas durante a evolução demonstrativa do projeto, co
 
 - Foco da revisÃ£o: separaÃ§Ã£o de responsabilidades e legibilidade dos componentes.
 - EvidÃªncia: alteraÃ§Ã£o-base `332b5e1` inspecionada junto dos arquivos `src/components/ui/Toast.tsx`, `src/context/DevLogContext.tsx`.
+
+## 2026-06-08 â€” add reusable accessible form field
+
+- Foco da revisÃ£o: persistÃªncia dos dados e recuperaÃ§Ã£o apÃ³s recarregar a pÃ¡gina.
+- EvidÃªncia: alteraÃ§Ã£o-base `abe7112` inspecionada junto dos arquivos `src/components/ui/Field.tsx`.
