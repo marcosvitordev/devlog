@@ -147,3 +147,8 @@ Notas sobre limites de componentes, fluxo de dados e escolhas de implementação
 
 - Limite observado: efeitos externos ficam isolados em hooks e operaÃ§Ãµes explÃ­citas.
 - RelaÃ§Ã£o com o cÃ³digo: `src/context/DevLogContext.tsx`, `src/utils/validation.ts` concentra a responsabilidade introduzida em `69f1183`.
+
+## 2026-06-08 â€” add reusable accessible form field
+
+- Limite observado: componentes reutilizÃ¡veis recebem dados por propriedades claras.
+- RelaÃ§Ã£o com o cÃ³digo: `src/components/ui/Field.tsx` concentra a responsabilidade introduzida em `abe7112`.
