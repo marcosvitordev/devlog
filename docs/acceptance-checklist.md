@@ -194,3 +194,9 @@ Critérios objetivos usados para considerar cada incremento funcional, compreens
 - [x] o layout nÃ£o cria rolagem horizontal em telas pequenas.
 - [x] A mudanÃ§a em `src/context/DevLogContext.tsx`, `src/utils/validation.ts` possui resultado visÃ­vel ou verificÃ¡vel.
 - [x] O checkpoint `69f1183` pode ser rastreado pelo histÃ³rico.
+
+## 2026-06-08 â€” add reusable accessible form field
+
+- [x] mensagens e estados vazios explicam o prÃ³ximo passo.
+- [x] A mudanÃ§a em `src/components/ui/Field.tsx` possui resultado visÃ­vel ou verificÃ¡vel.
+- [x] O checkpoint `abe7112` pode ser rastreado pelo histÃ³rico.
