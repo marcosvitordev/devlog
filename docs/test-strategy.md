@@ -146,3 +146,9 @@ Casos de teste e verificações manuais associados aos incrementos do DevLog. Ca
 - CenÃ¡rio: recarregar a aplicaÃ§Ã£o e conferir a persistÃªncia do estado.
 - Escopo exercitado: `src/context/DevLogContext.tsx`, `src/utils/validation.ts`, partindo do incremento `69f1183`.
 - Resultado esperado: a funcionalidade responde de forma determinÃ­stica e sem perda de dados.
+
+## 2026-06-08 â€” add reusable accessible form field
+
+- CenÃ¡rio: repetir a interaÃ§Ã£o com teclado e em viewport reduzida.
+- Escopo exercitado: `src/components/ui/Field.tsx`, partindo do incremento `abe7112`.
+- Resultado esperado: a funcionalidade responde de forma determinÃ­stica e sem perda de dados.
