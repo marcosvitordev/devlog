@@ -107,3 +107,8 @@ Pequenos acompanhamentos de manutenção, compatibilidade e operação local reg
 
 - VerificaÃ§Ã£o: o comportamento nÃ£o depende de credenciais ou serviÃ§os externos.
 - Acompanhamento: `src/context/DevLogContext.tsx`, `src/utils/validation.ts` permaneceu consistente apÃ³s o incremento `69f1183`.
+
+## 2026-06-08 â€” add reusable accessible form field
+
+- VerificaÃ§Ã£o: artefatos gerados continuam ignorados pelo repositÃ³rio.
+- Acompanhamento: `src/components/ui/Field.tsx` permaneceu consistente apÃ³s o incremento `abe7112`.
