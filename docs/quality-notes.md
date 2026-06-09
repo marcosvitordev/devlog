@@ -147,3 +147,8 @@ Revisões técnicas realizadas durante a evolução demonstrativa do projeto, co
 
 - Foco da revisÃ£o: persistÃªncia dos dados e recuperaÃ§Ã£o apÃ³s recarregar a pÃ¡gina.
 - EvidÃªncia: alteraÃ§Ã£o-base `abe7112` inspecionada junto dos arquivos `src/components/ui/Field.tsx`.
+
+## 2026-06-09 â€” connect dashboard to persisted data
+
+- Foco da revisÃ£o: navegaÃ§Ã£o por teclado, foco visÃ­vel e semÃ¢ntica acessÃ­vel.
+- EvidÃªncia: alteraÃ§Ã£o-base `ecff49c` inspecionada junto dos arquivos `src/pages/Dashboard.tsx`.
