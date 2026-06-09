@@ -1,15 +1,17 @@
 import { StatCard } from '../components/dashboard/StatCard'
 import { Card, CardHeader } from '../components/ui/Card'
-import { seedEntries, seedProjects, seedTechnologies } from '../data/seed'
+import { seedEntries, seedProjects } from '../data/seed'
+import { useDevLog } from '../context/DevLogContext'
 import { formatDate, formatMinutes } from '../utils/date'
 import { calculateStats } from '../utils/stats'
 
 export function Dashboard() {
-  const stats = calculateStats(seedProjects, seedEntries, seedTechnologies)
+  const { projects, entries, technologies } = useDevLog()
+  const stats = calculateStats(projects, entries, technologies)
   return (
     <div className="space-y-6 animate-slide-in">
       <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
-        <StatCard label="Projetos ativos" value={stats.activeProjects} detail={`${seedProjects.length} projetos no total`} icon="◇" />
+        <StatCard label="Projetos ativos" value={stats.activeProjects} detail={`${projects.length} projetos no total`} icon="◇" />
         <StatCard label="Tempo registrado" value={formatMinutes(stats.totalMinutes)} detail={`${stats.activeDays} dias com atividade`} icon="◷" />
         <StatCard label="Progresso médio" value={`${stats.averageProgress}%`} detail="em todos os projetos" icon="↗" />
         <StatCard label="Tecnologias" value={stats.technologyCount} detail="na sua stack" icon="⌘" />
