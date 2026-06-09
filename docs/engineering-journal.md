@@ -217,3 +217,8 @@ Registro dos checkpoints de implementação do DevLog. As notas explicam como ca
 
 - Checkpoint: o incremento **add reusable accessible form field** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
 - Escopo principal revisado: `src/components/ui/Field.tsx`.
+
+## 2026-06-09 â€” connect dashboard to persisted data
+
+- Checkpoint: o incremento **connect dashboard to persisted data** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
+- Escopo principal revisado: `src/pages/Dashboard.tsx`.
