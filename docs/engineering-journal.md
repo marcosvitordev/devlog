@@ -222,3 +222,8 @@ Registro dos checkpoints de implementação do DevLog. As notas explicam como ca
 
 - Checkpoint: o incremento **connect dashboard to persisted data** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
 - Escopo principal revisado: `src/pages/Dashboard.tsx`.
+
+## 2026-06-11 â€” create statistics page
+
+- Checkpoint: o incremento **create statistics page** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
+- Escopo principal revisado: `src/App.tsx`, `src/pages/Statistics.tsx`.
