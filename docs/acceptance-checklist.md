@@ -200,3 +200,9 @@ Critérios objetivos usados para considerar cada incremento funcional, compreens
 - [x] mensagens e estados vazios explicam o prÃ³ximo passo.
 - [x] A mudanÃ§a em `src/components/ui/Field.tsx` possui resultado visÃ­vel ou verificÃ¡vel.
 - [x] O checkpoint `abe7112` pode ser rastreado pelo histÃ³rico.
+
+## 2026-06-11 â€” create statistics page
+
+- [x] a aÃ§Ã£o principal pode ser concluÃ­da sem instruÃ§Ãµes externas.
+- [x] A mudanÃ§a em `src/App.tsx`, `src/pages/Statistics.tsx` possui resultado visÃ­vel ou verificÃ¡vel.
+- [x] O checkpoint `460a65d` pode ser rastreado pelo histÃ³rico.
