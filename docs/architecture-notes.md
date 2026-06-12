@@ -152,3 +152,8 @@ Notas sobre limites de componentes, fluxo de dados e escolhas de implementação
 
 - Limite observado: componentes reutilizÃ¡veis recebem dados por propriedades claras.
 - RelaÃ§Ã£o com o cÃ³digo: `src/components/ui/Field.tsx` concentra a responsabilidade introduzida em `abe7112`.
+
+## 2026-06-11 â€” create statistics page
+
+- Limite observado: estado permanece no contexto e apresentaÃ§Ã£o fica nos componentes.
+- RelaÃ§Ã£o com o cÃ³digo: `src/App.tsx`, `src/pages/Statistics.tsx` concentra a responsabilidade introduzida em `460a65d`.
