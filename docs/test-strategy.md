@@ -152,3 +152,9 @@ Casos de teste e verificações manuais associados aos incrementos do DevLog. Ca
 - CenÃ¡rio: repetir a interaÃ§Ã£o com teclado e em viewport reduzida.
 - Escopo exercitado: `src/components/ui/Field.tsx`, partindo do incremento `abe7112`.
 - Resultado esperado: a funcionalidade responde de forma determinÃ­stica e sem perda de dados.
+
+## 2026-06-11 â€” create statistics page
+
+- CenÃ¡rio: confirmar o caminho feliz e o feedback exibido ao usuÃ¡rio.
+- Escopo exercitado: `src/App.tsx`, `src/pages/Statistics.tsx`, partindo do incremento `460a65d`.
+- Resultado esperado: a funcionalidade responde de forma determinÃ­stica e sem perda de dados.
