@@ -112,3 +112,8 @@ Pequenos acompanhamentos de manutenção, compatibilidade e operação local reg
 
 - VerificaÃ§Ã£o: artefatos gerados continuam ignorados pelo repositÃ³rio.
 - Acompanhamento: `src/components/ui/Field.tsx` permaneceu consistente apÃ³s o incremento `abe7112`.
+
+## 2026-06-13 â€” visualize activity trends
+
+- VerificaÃ§Ã£o: nomes, imports e estrutura de pastas permanecem previsÃ­veis.
+- Acompanhamento: `src/components/statistics/ActivityChart.tsx`, `src/pages/Statistics.tsx` permaneceu consistente apÃ³s o incremento `cb5f027`.
