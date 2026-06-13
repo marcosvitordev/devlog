@@ -206,3 +206,9 @@ Critérios objetivos usados para considerar cada incremento funcional, compreens
 - [x] a aÃ§Ã£o principal pode ser concluÃ­da sem instruÃ§Ãµes externas.
 - [x] A mudanÃ§a em `src/App.tsx`, `src/pages/Statistics.tsx` possui resultado visÃ­vel ou verificÃ¡vel.
 - [x] O checkpoint `460a65d` pode ser rastreado pelo histÃ³rico.
+
+## 2026-06-13 â€” visualize activity trends
+
+- [x] o resultado permanece legÃ­vel nos temas claro e escuro.
+- [x] A mudanÃ§a em `src/components/statistics/ActivityChart.tsx`, `src/pages/Statistics.tsx` possui resultado visÃ­vel ou verificÃ¡vel.
+- [x] O checkpoint `cb5f027` pode ser rastreado pelo histÃ³rico.
