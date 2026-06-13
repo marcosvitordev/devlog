@@ -152,3 +152,8 @@ Revisões técnicas realizadas durante a evolução demonstrativa do projeto, co
 
 - Foco da revisÃ£o: navegaÃ§Ã£o por teclado, foco visÃ­vel e semÃ¢ntica acessÃ­vel.
 - EvidÃªncia: alteraÃ§Ã£o-base `ecff49c` inspecionada junto dos arquivos `src/pages/Dashboard.tsx`.
+
+## 2026-06-13 â€” visualize activity trends
+
+- Foco da revisÃ£o: estados vazios, limites de entrada e mensagens de feedback.
+- EvidÃªncia: alteraÃ§Ã£o-base `cb5f027` inspecionada junto dos arquivos `src/components/statistics/ActivityChart.tsx`, `src/pages/Statistics.tsx`.
