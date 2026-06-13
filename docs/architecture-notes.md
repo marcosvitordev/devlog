@@ -157,3 +157,8 @@ Notas sobre limites de componentes, fluxo de dados e escolhas de implementação
 
 - Limite observado: estado permanece no contexto e apresentaÃ§Ã£o fica nos componentes.
 - RelaÃ§Ã£o com o cÃ³digo: `src/App.tsx`, `src/pages/Statistics.tsx` concentra a responsabilidade introduzida em `460a65d`.
+
+## 2026-06-13 â€” visualize activity trends
+
+- Limite observado: tipos de domÃ­nio sÃ£o reutilizados sem duplicar contratos.
+- RelaÃ§Ã£o com o cÃ³digo: `src/components/statistics/ActivityChart.tsx`, `src/pages/Statistics.tsx` concentra a responsabilidade introduzida em `cb5f027`.
