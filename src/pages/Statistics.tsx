@@ -1,5 +1,6 @@
 import { StatCard } from '../components/dashboard/StatCard'
 import { ActivityChart } from '../components/statistics/ActivityChart'
+import { ActivityHeatmap } from '../components/statistics/ActivityHeatmap'
 import { Card, CardHeader } from '../components/ui/Card'
 import { useDevLog } from '../context/DevLogContext'
 import type { ActivityType } from '../types'
@@ -25,6 +26,7 @@ export function Statistics() {
         <Card><CardHeader title="Atividade recente" /><ActivityChart entries={entries} /></Card>
         <Card><CardHeader title="Tempo por tipo" /><div className="space-y-4">{byType.map((item) => <div key={item.type} className="grid grid-cols-[5rem_1fr_auto] items-center gap-3 text-sm"><span className="font-semibold text-slate-500">{item.label}</span><div className="h-3 overflow-hidden rounded-full bg-slate-100 dark:bg-slate-800"><div className="h-full rounded-full bg-indigo-500" style={{ width: `${item.minutes / maxMinutes * 100}%` }} /></div><span className="w-16 text-right text-xs text-slate-400">{formatMinutes(item.minutes)}</span></div>)}</div></Card>
       </div>
+      <Card><CardHeader title="Consistência — últimos 28 dias" /><ActivityHeatmap entries={entries} /></Card>
     </div>
   )
 }
