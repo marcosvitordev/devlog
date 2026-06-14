@@ -157,3 +157,8 @@ Revisões técnicas realizadas durante a evolução demonstrativa do projeto, co
 
 - Foco da revisÃ£o: estados vazios, limites de entrada e mensagens de feedback.
 - EvidÃªncia: alteraÃ§Ã£o-base `cb5f027` inspecionada junto dos arquivos `src/components/statistics/ActivityChart.tsx`, `src/pages/Statistics.tsx`.
+
+## 2026-06-14 â€” add activity heatmap
+
+- Foco da revisÃ£o: separaÃ§Ã£o de responsabilidades e legibilidade dos componentes.
+- EvidÃªncia: alteraÃ§Ã£o-base `b6a9e98` inspecionada junto dos arquivos `src/components/statistics/ActivityHeatmap.tsx`, `src/pages/Statistics.tsx`.
