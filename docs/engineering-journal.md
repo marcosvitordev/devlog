@@ -232,3 +232,8 @@ Registro dos checkpoints de implementação do DevLog. As notas explicam como ca
 
 - Checkpoint: o incremento **visualize activity trends** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
 - Escopo principal revisado: `src/components/statistics/ActivityChart.tsx`, `src/pages/Statistics.tsx`.
+
+## 2026-06-14 â€” add activity heatmap
+
+- Checkpoint: o incremento **add activity heatmap** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
+- Escopo principal revisado: `src/components/statistics/ActivityHeatmap.tsx`, `src/pages/Statistics.tsx`.
