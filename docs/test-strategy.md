@@ -158,3 +158,9 @@ Casos de teste e verificações manuais associados aos incrementos do DevLog. Ca
 - CenÃ¡rio: confirmar o caminho feliz e o feedback exibido ao usuÃ¡rio.
 - Escopo exercitado: `src/App.tsx`, `src/pages/Statistics.tsx`, partindo do incremento `460a65d`.
 - Resultado esperado: a funcionalidade responde de forma determinÃ­stica e sem perda de dados.
+
+## 2026-06-14 â€” add activity heatmap
+
+- CenÃ¡rio: recarregar a aplicaÃ§Ã£o e conferir a persistÃªncia do estado.
+- Escopo exercitado: `src/components/statistics/ActivityHeatmap.tsx`, `src/pages/Statistics.tsx`, partindo do incremento `b6a9e98`.
+- Resultado esperado: a funcionalidade responde de forma determinÃ­stica e sem perda de dados.
