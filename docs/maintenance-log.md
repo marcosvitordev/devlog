@@ -117,3 +117,8 @@ Pequenos acompanhamentos de manutenção, compatibilidade e operação local reg
 
 - VerificaÃ§Ã£o: nomes, imports e estrutura de pastas permanecem previsÃ­veis.
 - Acompanhamento: `src/components/statistics/ActivityChart.tsx`, `src/pages/Statistics.tsx` permaneceu consistente apÃ³s o incremento `cb5f027`.
+
+## 2026-06-14 â€” add activity heatmap
+
+- VerificaÃ§Ã£o: o comportamento nÃ£o depende de credenciais ou serviÃ§os externos.
+- Acompanhamento: `src/components/statistics/ActivityHeatmap.tsx`, `src/pages/Statistics.tsx` permaneceu consistente apÃ³s o incremento `b6a9e98`.
