@@ -162,3 +162,8 @@ Notas sobre limites de componentes, fluxo de dados e escolhas de implementação
 
 - Limite observado: tipos de domÃ­nio sÃ£o reutilizados sem duplicar contratos.
 - RelaÃ§Ã£o com o cÃ³digo: `src/components/statistics/ActivityChart.tsx`, `src/pages/Statistics.tsx` concentra a responsabilidade introduzida em `cb5f027`.
+
+## 2026-06-15 â€” implement global search
+
+- Limite observado: componentes reutilizÃ¡veis recebem dados por propriedades claras.
+- RelaÃ§Ã£o com o cÃ³digo: `src/components/layout/AppShell.tsx`, `src/components/search/GlobalSearch.tsx` concentra a responsabilidade introduzida em `ecb10c8`.
