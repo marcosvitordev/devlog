@@ -162,3 +162,8 @@ Revisões técnicas realizadas durante a evolução demonstrativa do projeto, co
 
 - Foco da revisÃ£o: separaÃ§Ã£o de responsabilidades e legibilidade dos componentes.
 - EvidÃªncia: alteraÃ§Ã£o-base `b6a9e98` inspecionada junto dos arquivos `src/components/statistics/ActivityHeatmap.tsx`, `src/pages/Statistics.tsx`.
+
+## 2026-06-16 â€” add global search keyboard shortcut
+
+- Foco da revisÃ£o: persistÃªncia dos dados e recuperaÃ§Ã£o apÃ³s recarregar a pÃ¡gina.
+- EvidÃªncia: alteraÃ§Ã£o-base `e8c5d58` inspecionada junto dos arquivos `src/components/search/GlobalSearch.tsx`.
