@@ -242,3 +242,8 @@ Registro dos checkpoints de implementação do DevLog. As notas explicam como ca
 
 - Checkpoint: o incremento **implement global search** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
 - Escopo principal revisado: `src/components/layout/AppShell.tsx`, `src/components/search/GlobalSearch.tsx`.
+
+## 2026-06-16 â€” add global search keyboard shortcut
+
+- Checkpoint: o incremento **add global search keyboard shortcut** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
+- Escopo principal revisado: `src/components/search/GlobalSearch.tsx`.
