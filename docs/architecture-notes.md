@@ -167,3 +167,8 @@ Notas sobre limites de componentes, fluxo de dados e escolhas de implementação
 
 - Limite observado: componentes reutilizÃ¡veis recebem dados por propriedades claras.
 - RelaÃ§Ã£o com o cÃ³digo: `src/components/layout/AppShell.tsx`, `src/components/search/GlobalSearch.tsx` concentra a responsabilidade introduzida em `ecb10c8`.
+
+## 2026-06-16 â€” add global search keyboard shortcut
+
+- Limite observado: utilitÃ¡rios puros concentram cÃ¡lculos que podem ser testados.
+- RelaÃ§Ã£o com o cÃ³digo: `src/components/search/GlobalSearch.tsx` concentra a responsabilidade introduzida em `e8c5d58`.
