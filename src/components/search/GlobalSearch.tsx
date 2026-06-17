@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { useDevLog } from '../../context/DevLogContext'
 import type { Page } from '../../types'
 import { Button } from '../ui/Button'
@@ -9,6 +9,16 @@ export function GlobalSearch({ onNavigate }: { onNavigate: (page: Page) => void 
   const { projects, entries, technologies } = useDevLog()
   const [open, setOpen] = useState(false)
   const [query, setQuery] = useState('')
+  useEffect(() => {
+    const handleShortcut = (event: KeyboardEvent) => {
+      if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === 'k') {
+        event.preventDefault()
+        setOpen(true)
+      }
+    }
+    window.addEventListener('keydown', handleShortcut)
+    return () => window.removeEventListener('keydown', handleShortcut)
+  }, [])
   const normalized = query.trim().toLowerCase()
   const results = normalized ? [
     ...projects.filter((item) => `${item.name} ${item.description}`.toLowerCase().includes(normalized)).map((item) => ({ id: item.id, title: item.name, detail: 'Projeto', page: 'projects' as Page })),
