@@ -218,3 +218,9 @@ Critérios objetivos usados para considerar cada incremento funcional, compreens
 - [x] o layout nÃ£o cria rolagem horizontal em telas pequenas.
 - [x] A mudanÃ§a em `src/components/statistics/ActivityHeatmap.tsx`, `src/pages/Statistics.tsx` possui resultado visÃ­vel ou verificÃ¡vel.
 - [x] O checkpoint `b6a9e98` pode ser rastreado pelo histÃ³rico.
+
+## 2026-06-16 â€” add global search keyboard shortcut
+
+- [x] os dados continuam disponÃ­veis apÃ³s atualizar o navegador.
+- [x] A mudanÃ§a em `src/components/search/GlobalSearch.tsx` possui resultado visÃ­vel ou verificÃ¡vel.
+- [x] O checkpoint `e8c5d58` pode ser rastreado pelo histÃ³rico.
