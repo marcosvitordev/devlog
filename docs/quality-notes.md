@@ -167,3 +167,8 @@ Revisões técnicas realizadas durante a evolução demonstrativa do projeto, co
 
 - Foco da revisÃ£o: persistÃªncia dos dados e recuperaÃ§Ã£o apÃ³s recarregar a pÃ¡gina.
 - EvidÃªncia: alteraÃ§Ã£o-base `e8c5d58` inspecionada junto dos arquivos `src/components/search/GlobalSearch.tsx`.
+
+## 2026-06-20 â€” add application error boundary
+
+- Foco da revisÃ£o: navegaÃ§Ã£o por teclado, foco visÃ­vel e semÃ¢ntica acessÃ­vel.
+- EvidÃªncia: alteraÃ§Ã£o-base `067189c` inspecionada junto dos arquivos `src/components/ErrorBoundary.tsx`, `src/main.tsx`.
