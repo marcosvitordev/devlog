@@ -247,3 +247,8 @@ Registro dos checkpoints de implementação do DevLog. As notas explicam como ca
 
 - Checkpoint: o incremento **add global search keyboard shortcut** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
 - Escopo principal revisado: `src/components/search/GlobalSearch.tsx`.
+
+## 2026-06-20 â€” add application error boundary
+
+- Checkpoint: o incremento **add application error boundary** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
+- Escopo principal revisado: `src/components/ErrorBoundary.tsx`, `src/main.tsx`.
