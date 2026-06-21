@@ -122,3 +122,8 @@ Pequenos acompanhamentos de manutenção, compatibilidade e operação local reg
 
 - VerificaÃ§Ã£o: o comportamento nÃ£o depende de credenciais ou serviÃ§os externos.
 - Acompanhamento: `src/components/statistics/ActivityHeatmap.tsx`, `src/pages/Statistics.tsx` permaneceu consistente apÃ³s o incremento `b6a9e98`.
+
+## 2026-06-20 â€” add application error boundary
+
+- VerificaÃ§Ã£o: dependÃªncias e scripts continuam coerentes com o build de produÃ§Ã£o.
+- Acompanhamento: `src/components/ErrorBoundary.tsx`, `src/main.tsx` permaneceu consistente apÃ³s o incremento `067189c`.
