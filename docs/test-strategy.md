@@ -176,3 +176,9 @@ Casos de teste e verificações manuais associados aos incrementos do DevLog. Ca
 - CenÃ¡rio: exercitar entradas vazias, limites e valores inesperados.
 - Escopo exercitado: `src/components/settings/DataManager.tsx`, `src/context/DevLogContext.tsx`, `src/pages/Statistics.tsx`, partindo do incremento `8df8635`.
 - Resultado esperado: a funcionalidade responde de forma determinÃ­stica e sem perda de dados.
+
+## 2026-06-21 â€” add data export and import
+
+- CenÃ¡rio: exercitar entradas vazias, limites e valores inesperados.
+- Escopo exercitado: `src/components/settings/DataManager.tsx`, `src/context/DevLogContext.tsx`, `src/pages/Statistics.tsx`, partindo do incremento `8df8635`.
+- Resultado esperado: a funcionalidade responde de forma determinÃ­stica e sem perda de dados.
