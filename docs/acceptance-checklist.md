@@ -230,3 +230,9 @@ Critérios objetivos usados para considerar cada incremento funcional, compreens
 - [x] a aÃ§Ã£o principal pode ser concluÃ­da sem instruÃ§Ãµes externas.
 - [x] A mudanÃ§a em `src/components/ErrorBoundary.tsx`, `src/main.tsx` possui resultado visÃ­vel ou verificÃ¡vel.
 - [x] O checkpoint `067189c` pode ser rastreado pelo histÃ³rico.
+
+## 2026-06-21 â€” add data export and import
+
+- [x] o resultado permanece legÃ­vel nos temas claro e escuro.
+- [x] A mudanÃ§a em `src/components/settings/DataManager.tsx`, `src/context/DevLogContext.tsx`, `src/pages/Statistics.tsx` possui resultado visÃ­vel ou verificÃ¡vel.
+- [x] O checkpoint `8df8635` pode ser rastreado pelo histÃ³rico.
