@@ -252,3 +252,8 @@ Registro dos checkpoints de implementação do DevLog. As notas explicam como ca
 
 - Checkpoint: o incremento **add application error boundary** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
 - Escopo principal revisado: `src/components/ErrorBoundary.tsx`, `src/main.tsx`.
+
+## 2026-06-21 â€” add data export and import
+
+- Checkpoint: o incremento **add data export and import** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
+- Escopo principal revisado: `src/components/settings/DataManager.tsx`, `src/context/DevLogContext.tsx`, `src/pages/Statistics.tsx`, `src/types/index.ts`.
