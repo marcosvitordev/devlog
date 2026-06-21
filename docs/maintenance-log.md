@@ -127,3 +127,8 @@ Pequenos acompanhamentos de manutenção, compatibilidade e operação local reg
 
 - VerificaÃ§Ã£o: dependÃªncias e scripts continuam coerentes com o build de produÃ§Ã£o.
 - Acompanhamento: `src/components/ErrorBoundary.tsx`, `src/main.tsx` permaneceu consistente apÃ³s o incremento `067189c`.
+
+## 2026-06-21 â€” add data export and import
+
+- VerificaÃ§Ã£o: nomes, imports e estrutura de pastas permanecem previsÃ­veis.
+- Acompanhamento: `src/components/settings/DataManager.tsx`, `src/context/DevLogContext.tsx`, `src/pages/Statistics.tsx` permaneceu consistente apÃ³s o incremento `8df8635`.
