@@ -172,3 +172,8 @@ Notas sobre limites de componentes, fluxo de dados e escolhas de implementação
 
 - Limite observado: utilitÃ¡rios puros concentram cÃ¡lculos que podem ser testados.
 - RelaÃ§Ã£o com o cÃ³digo: `src/components/search/GlobalSearch.tsx` concentra a responsabilidade introduzida em `e8c5d58`.
+
+## 2026-06-21 â€” add data export and import
+
+- Limite observado: tipos de domÃ­nio sÃ£o reutilizados sem duplicar contratos.
+- RelaÃ§Ã£o com o cÃ³digo: `src/components/settings/DataManager.tsx`, `src/context/DevLogContext.tsx`, `src/pages/Statistics.tsx` concentra a responsabilidade introduzida em `8df8635`.
