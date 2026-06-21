@@ -224,3 +224,9 @@ Critérios objetivos usados para considerar cada incremento funcional, compreens
 - [x] os dados continuam disponÃ­veis apÃ³s atualizar o navegador.
 - [x] A mudanÃ§a em `src/components/search/GlobalSearch.tsx` possui resultado visÃ­vel ou verificÃ¡vel.
 - [x] O checkpoint `e8c5d58` pode ser rastreado pelo histÃ³rico.
+
+## 2026-06-20 â€” add application error boundary
+
+- [x] a aÃ§Ã£o principal pode ser concluÃ­da sem instruÃ§Ãµes externas.
+- [x] A mudanÃ§a em `src/components/ErrorBoundary.tsx`, `src/main.tsx` possui resultado visÃ­vel ou verificÃ¡vel.
+- [x] O checkpoint `067189c` pode ser rastreado pelo histÃ³rico.
