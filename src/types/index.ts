@@ -46,3 +46,11 @@ export interface ToastMessage {
   message: string
   tone: 'success' | 'error' | 'info'
 }
+
+export interface DevLogBackup {
+  version: 1
+  exportedAt: string
+  projects: Project[]
+  entries: JournalEntry[]
+  technologies: Technology[]
+}

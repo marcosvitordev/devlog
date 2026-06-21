@@ -1,7 +1,7 @@
 import { createContext, useContext, useState, type ReactNode } from 'react'
 import { seedEntries, seedProjects, seedTechnologies } from '../data/seed'
 import { useLocalStorage } from '../hooks/useLocalStorage'
-import type { JournalEntry, Project, Technology, ToastMessage } from '../types'
+import type { DevLogBackup, JournalEntry, Project, Technology, ToastMessage } from '../types'
 import type { ProjectInput } from '../components/projects/ProjectForm'
 import { todayISO } from '../utils/date'
 import type { EntryInput } from '../components/journal/EntryForm'
@@ -20,6 +20,7 @@ interface DevLogValue {
   technologies: Technology[]
   addTechnology: (data: TechnologyInput) => void
   deleteTechnology: (id: string) => void
+  restoreBackup: (backup: DevLogBackup) => void
 }
 
 const DevLogContext = createContext<DevLogValue | null>(null)
@@ -47,7 +48,13 @@ export function DevLogProvider({ children }: { children: ReactNode }) {
   const deleteEntry = (id: string) => setEntries((current) => current.filter((entry) => entry.id !== id))
   const addTechnology = (data: TechnologyInput) => { setTechnologies((current) => [{ ...data, id: crypto.randomUUID(), createdAt: todayISO() }, ...current]); notify('Tecnologia adicionada.') }
   const deleteTechnology = (id: string) => setTechnologies((current) => current.filter((technology) => technology.id !== id))
-  return <DevLogContext.Provider value={{ projects, addProject, updateProject, deleteProject, entries, addEntry, deleteEntry, technologies, addTechnology, deleteTechnology }}>{children}<ToastViewport messages={toasts} onDismiss={(id) => setToasts((current) => current.filter((toast) => toast.id !== id))} /></DevLogContext.Provider>
+  const restoreBackup = (backup: DevLogBackup) => {
+    setProjects(backup.projects)
+    setEntries(backup.entries)
+    setTechnologies(backup.technologies)
+    notify('Backup importado com sucesso.')
+  }
+  return <DevLogContext.Provider value={{ projects, addProject, updateProject, deleteProject, entries, addEntry, deleteEntry, technologies, addTechnology, deleteTechnology, restoreBackup }}>{children}<ToastViewport messages={toasts} onDismiss={(id) => setToasts((current) => current.filter((toast) => toast.id !== id))} /></DevLogContext.Provider>
 }
 
 export function useDevLog() {
