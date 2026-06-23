@@ -172,3 +172,8 @@ Revisões técnicas realizadas durante a evolução demonstrativa do projeto, co
 
 - Foco da revisÃ£o: navegaÃ§Ã£o por teclado, foco visÃ­vel e semÃ¢ntica acessÃ­vel.
 - EvidÃªncia: alteraÃ§Ã£o-base `067189c` inspecionada junto dos arquivos `src/components/ErrorBoundary.tsx`, `src/main.tsx`.
+
+## 2026-06-23 â€” cover statistics and validation utilities
+
+- Foco da revisÃ£o: estados vazios, limites de entrada e mensagens de feedback.
+- EvidÃªncia: alteraÃ§Ã£o-base `96ef55f` inspecionada junto dos arquivos `package.json`, `src/utils/stats.test.ts`, `src/utils/validation.test.ts`.
