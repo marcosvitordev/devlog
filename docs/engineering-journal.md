@@ -257,3 +257,8 @@ Registro dos checkpoints de implementação do DevLog. As notas explicam como ca
 
 - Checkpoint: o incremento **add data export and import** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
 - Escopo principal revisado: `src/components/settings/DataManager.tsx`, `src/context/DevLogContext.tsx`, `src/pages/Statistics.tsx`, `src/types/index.ts`.
+
+## 2026-06-23 â€” cover statistics and validation utilities
+
+- Checkpoint: o incremento **cover statistics and validation utilities** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
+- Escopo principal revisado: `package.json`, `src/utils/stats.test.ts`, `src/utils/validation.test.ts`.
