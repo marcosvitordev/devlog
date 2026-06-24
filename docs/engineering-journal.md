@@ -262,3 +262,8 @@ Registro dos checkpoints de implementação do DevLog. As notas explicam como ca
 
 - Checkpoint: o incremento **cover statistics and validation utilities** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
 - Escopo principal revisado: `package.json`, `src/utils/stats.test.ts`, `src/utils/validation.test.ts`.
+
+## 2026-06-24 â€” document features and local setup
+
+- Checkpoint: o incremento **document features and local setup** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
+- Escopo principal revisado: `README.md`.
