@@ -177,3 +177,8 @@ Revisões técnicas realizadas durante a evolução demonstrativa do projeto, co
 
 - Foco da revisÃ£o: estados vazios, limites de entrada e mensagens de feedback.
 - EvidÃªncia: alteraÃ§Ã£o-base `96ef55f` inspecionada junto dos arquivos `package.json`, `src/utils/stats.test.ts`, `src/utils/validation.test.ts`.
+
+## 2026-06-24 â€” document features and local setup
+
+- Foco da revisÃ£o: separaÃ§Ã£o de responsabilidades e legibilidade dos componentes.
+- EvidÃªncia: alteraÃ§Ã£o-base `cf3b815` inspecionada junto dos arquivos `README.md`.
