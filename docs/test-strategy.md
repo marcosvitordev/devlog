@@ -182,3 +182,9 @@ Casos de teste e verificações manuais associados aos incrementos do DevLog. Ca
 - CenÃ¡rio: exercitar entradas vazias, limites e valores inesperados.
 - Escopo exercitado: `src/components/settings/DataManager.tsx`, `src/context/DevLogContext.tsx`, `src/pages/Statistics.tsx`, partindo do incremento `8df8635`.
 - Resultado esperado: a funcionalidade responde de forma determinÃ­stica e sem perda de dados.
+
+## 2026-06-25 â€” improve responsive accessibility
+
+- CenÃ¡rio: verificar que filtros e ordenaÃ§Ã£o preservam os dados originais.
+- Escopo exercitado: `src/index.css`, partindo do incremento `5198c6e`.
+- Resultado esperado: a funcionalidade responde de forma determinÃ­stica e sem perda de dados.
