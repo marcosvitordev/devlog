@@ -242,3 +242,9 @@ Critérios objetivos usados para considerar cada incremento funcional, compreens
 - [x] mensagens e estados vazios explicam o prÃ³ximo passo.
 - [x] A mudanÃ§a em `README.md` possui resultado visÃ­vel ou verificÃ¡vel.
 - [x] O checkpoint `cf3b815` pode ser rastreado pelo histÃ³rico.
+
+## 2026-06-25 â€” improve responsive accessibility
+
+- [x] os dados continuam disponÃ­veis apÃ³s atualizar o navegador.
+- [x] A mudanÃ§a em `src/index.css` possui resultado visÃ­vel ou verificÃ¡vel.
+- [x] O checkpoint `5198c6e` pode ser rastreado pelo histÃ³rico.
