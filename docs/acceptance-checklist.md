@@ -236,3 +236,9 @@ Critérios objetivos usados para considerar cada incremento funcional, compreens
 - [x] o resultado permanece legÃ­vel nos temas claro e escuro.
 - [x] A mudanÃ§a em `src/components/settings/DataManager.tsx`, `src/context/DevLogContext.tsx`, `src/pages/Statistics.tsx` possui resultado visÃ­vel ou verificÃ¡vel.
 - [x] O checkpoint `8df8635` pode ser rastreado pelo histÃ³rico.
+
+## 2026-06-24 â€” document features and local setup
+
+- [x] mensagens e estados vazios explicam o prÃ³ximo passo.
+- [x] A mudanÃ§a em `README.md` possui resultado visÃ­vel ou verificÃ¡vel.
+- [x] O checkpoint `cf3b815` pode ser rastreado pelo histÃ³rico.
