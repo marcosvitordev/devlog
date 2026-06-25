@@ -132,3 +132,8 @@ Pequenos acompanhamentos de manutenção, compatibilidade e operação local reg
 
 - VerificaÃ§Ã£o: nomes, imports e estrutura de pastas permanecem previsÃ­veis.
 - Acompanhamento: `src/components/settings/DataManager.tsx`, `src/context/DevLogContext.tsx`, `src/pages/Statistics.tsx` permaneceu consistente apÃ³s o incremento `8df8635`.
+
+## 2026-06-25 â€” improve responsive accessibility
+
+- VerificaÃ§Ã£o: a documentaÃ§Ã£o acompanha o comportamento entregue.
+- Acompanhamento: `src/index.css` permaneceu consistente apÃ³s o incremento `5198c6e`.
