@@ -87,3 +87,8 @@ Decisões de produto e arquitetura que orientaram a construção incremental do 
 
 - DecisÃ£o: manter **add application error boundary** como uma etapa independente na evoluÃ§Ã£o do DevLog.
 - Motivo: reduzir acoplamento e permitir evoluÃ§Ã£o incremental, sem esconder o contexto da mudanÃ§a original `067189c`.
+
+## 2026-06-24 â€” document features and local setup
+
+- DecisÃ£o: manter **document features and local setup** como uma etapa independente na evoluÃ§Ã£o do DevLog.
+- Motivo: facilitar testes e futuras mudanÃ§as sem regressÃµes, sem esconder o contexto da mudanÃ§a original `cf3b815`.
