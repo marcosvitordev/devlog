@@ -267,3 +267,8 @@ Registro dos checkpoints de implementação do DevLog. As notas explicam como ca
 
 - Checkpoint: o incremento **document features and local setup** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
 - Escopo principal revisado: `README.md`.
+
+## 2026-06-25 â€” improve responsive accessibility
+
+- Checkpoint: o incremento **improve responsive accessibility** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
+- Escopo principal revisado: `src/index.css`.
