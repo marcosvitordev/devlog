@@ -182,3 +182,8 @@ Notas sobre limites de componentes, fluxo de dados e escolhas de implementação
 
 - Limite observado: efeitos externos ficam isolados em hooks e operaÃ§Ãµes explÃ­citas.
 - RelaÃ§Ã£o com o cÃ³digo: `package.json`, `src/utils/stats.test.ts`, `src/utils/validation.test.ts` concentra a responsabilidade introduzida em `96ef55f`.
+
+## 2026-06-25 â€” improve responsive accessibility
+
+- Limite observado: utilitÃ¡rios puros concentram cÃ¡lculos que podem ser testados.
+- RelaÃ§Ã£o com o cÃ³digo: `src/index.css` concentra a responsabilidade introduzida em `5198c6e`.
