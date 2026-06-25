@@ -15,6 +15,14 @@ html { scroll-behavior: smooth; }
 body { margin: 0; min-width: 320px; min-height: 100vh; }
 button, input, textarea, select { font: inherit; }
 button { cursor: pointer; }
+input, textarea, select { max-width: 100%; }
+
+:focus-visible { outline: 3px solid rgb(99 102 241 / 45%); outline-offset: 2px; }
+
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #cbd5e1; border: 3px solid transparent; border-radius: 999px; background-clip: content-box; }
+.dark ::-webkit-scrollbar-thumb { background-color: #475569; }
 
 ::selection { background: #c7d2fe; color: #312e81; }
 
@@ -27,3 +35,12 @@ button { cursor: pointer; }
 }
 
 .animate-slide-in { animation: slide-in 180ms ease-out; }
+
+@media (max-width: 639px) {
+  .animate-slide-in { animation-duration: 120ms; }
+  input[type="date"] { min-height: 42px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
