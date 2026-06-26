@@ -182,3 +182,8 @@ Revisões técnicas realizadas durante a evolução demonstrativa do projeto, co
 
 - Foco da revisÃ£o: separaÃ§Ã£o de responsabilidades e legibilidade dos componentes.
 - EvidÃªncia: alteraÃ§Ã£o-base `cf3b815` inspecionada junto dos arquivos `README.md`.
+
+## 2026-06-26 â€” finalize development configuration
+
+- Foco da revisÃ£o: persistÃªncia dos dados e recuperaÃ§Ã£o apÃ³s recarregar a pÃ¡gina.
+- EvidÃªncia: alteraÃ§Ã£o-base `3d862c6` inspecionada junto dos arquivos `eslint.config.js`, `package.json`.
