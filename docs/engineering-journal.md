@@ -272,3 +272,8 @@ Registro dos checkpoints de implementação do DevLog. As notas explicam como ca
 
 - Checkpoint: o incremento **improve responsive accessibility** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
 - Escopo principal revisado: `src/index.css`.
+
+## 2026-06-26 â€” finalize development configuration
+
+- Checkpoint: o incremento **finalize development configuration** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
+- Escopo principal revisado: `eslint.config.js`, `package.json`.
