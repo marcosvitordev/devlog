@@ -187,3 +187,8 @@ Notas sobre limites de componentes, fluxo de dados e escolhas de implementação
 
 - Limite observado: utilitÃ¡rios puros concentram cÃ¡lculos que podem ser testados.
 - RelaÃ§Ã£o com o cÃ³digo: `src/index.css` concentra a responsabilidade introduzida em `5198c6e`.
+
+## 2026-06-26 â€” finalize development configuration
+
+- Limite observado: estado permanece no contexto e apresentaÃ§Ã£o fica nos componentes.
+- RelaÃ§Ã£o com o cÃ³digo: `eslint.config.js`, `package.json` concentra a responsabilidade introduzida em `3d862c6`.
