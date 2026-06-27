@@ -137,3 +137,8 @@ Pequenos acompanhamentos de manutenção, compatibilidade e operação local reg
 
 - VerificaÃ§Ã£o: a documentaÃ§Ã£o acompanha o comportamento entregue.
 - Acompanhamento: `src/index.css` permaneceu consistente apÃ³s o incremento `5198c6e`.
+
+## 2026-06-26 â€” finalize development configuration
+
+- VerificaÃ§Ã£o: dependÃªncias e scripts continuam coerentes com o build de produÃ§Ã£o.
+- Acompanhamento: `eslint.config.js`, `package.json` permaneceu consistente apÃ³s o incremento `3d862c6`.
