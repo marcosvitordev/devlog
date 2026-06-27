@@ -277,3 +277,8 @@ Registro dos checkpoints de implementação do DevLog. As notas explicam como ca
 
 - Checkpoint: o incremento **finalize development configuration** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
 - Escopo principal revisado: `eslint.config.js`, `package.json`.
+
+## 2026-06-27 â€” release devlog 1.0.0
+
+- Checkpoint: o incremento **release devlog 1.0.0** foi consolidado como uma entrega pequena, rastreÃ¡vel e executÃ¡vel.
+- Escopo principal revisado: `CHANGELOG.md`, `package-lock.json`, `package.json`, `scripts/verify-git-history.ps1`.
