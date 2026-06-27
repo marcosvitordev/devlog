@@ -248,3 +248,9 @@ Critérios objetivos usados para considerar cada incremento funcional, compreens
 - [x] os dados continuam disponÃ­veis apÃ³s atualizar o navegador.
 - [x] A mudanÃ§a em `src/index.css` possui resultado visÃ­vel ou verificÃ¡vel.
 - [x] O checkpoint `5198c6e` pode ser rastreado pelo histÃ³rico.
+
+## 2026-06-26 â€” finalize development configuration
+
+- [x] a aÃ§Ã£o principal pode ser concluÃ­da sem instruÃ§Ãµes externas.
+- [x] A mudanÃ§a em `eslint.config.js`, `package.json` possui resultado visÃ­vel ou verificÃ¡vel.
+- [x] O checkpoint `3d862c6` pode ser rastreado pelo histÃ³rico.
