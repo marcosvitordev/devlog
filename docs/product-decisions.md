@@ -92,3 +92,8 @@ Decisões de produto e arquitetura que orientaram a construção incremental do 
 
 - DecisÃ£o: manter **document features and local setup** como uma etapa independente na evoluÃ§Ã£o do DevLog.
 - Motivo: facilitar testes e futuras mudanÃ§as sem regressÃµes, sem esconder o contexto da mudanÃ§a original `cf3b815`.
+
+## 2026-06-27 â€” release devlog 1.0.0
+
+- DecisÃ£o: manter **release devlog 1.0.0** como uma etapa independente na evoluÃ§Ã£o do DevLog.
+- Motivo: manter o fluxo principal simples para uso cotidiano, sem esconder o contexto da mudanÃ§a original `074d42b`.
