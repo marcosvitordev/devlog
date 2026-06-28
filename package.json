@@ -1,13 +1,14 @@
 {
   "name": "devlog-developer-activity-journal",
   "private": true,
-  "version": "0.1.0",
+  "version": "1.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
     "lint": "eslint .",
     "test": "vitest run",
+    "verify:history": "powershell -ExecutionPolicy Bypass -File ./scripts/verify-git-history.ps1",
     "preview": "vite preview"
   },
   "dependencies": {
